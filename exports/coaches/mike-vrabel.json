@@ -159,40 +159,40 @@
       "n": 76,
       "go_rate": 0.7105,
       "model_go_rate": 0.9605,
-      "league_n": 3329,
-      "league_go_rate": 0.681
+      "league_n": 3353,
+      "league_go_rate": 0.6815
     },
     {
       "bucket": "2-3",
       "n": 133,
       "go_rate": 0.2932,
       "model_go_rate": 0.7218,
-      "league_n": 4329,
-      "league_go_rate": 0.3033
+      "league_n": 4349,
+      "league_go_rate": 0.304
     },
     {
       "bucket": "4-6",
       "n": 210,
       "go_rate": 0.1095,
       "model_go_rate": 0.5619,
-      "league_n": 6483,
-      "league_go_rate": 0.1493
+      "league_n": 6510,
+      "league_go_rate": 0.1492
     },
     {
       "bucket": "7-10",
       "n": 213,
       "go_rate": 0.0798,
       "model_go_rate": 0.3944,
-      "league_n": 7295,
-      "league_go_rate": 0.0832
+      "league_n": 7348,
+      "league_go_rate": 0.0833
     },
     {
       "bucket": "11+",
       "n": 247,
       "go_rate": 0.0526,
       "model_go_rate": 0.0972,
-      "league_n": 7352,
-      "league_go_rate": 0.0535
+      "league_n": 7400,
+      "league_go_rate": 0.0536
     }
   ],
   "worst": [

@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 68,
-    "go": 11,
-    "clear_spots": 20,
-    "clear_go": 7,
-    "agreed": 41,
-    "wins_lost": 0.4805,
-    "wins_lost_kicking": 0.4803
+    "decisions": 74,
+    "go": 13,
+    "clear_spots": 24,
+    "clear_go": 9,
+    "agreed": 45,
+    "wins_lost": 0.5281,
+    "wins_lost_kicking": 0.528
   },
   "out_of_sample": {
-    "decisions": 68,
-    "go": 11,
-    "clear_spots": 20,
-    "clear_go": 7,
-    "agreed": 41,
-    "wins_lost": 0.4805,
-    "wins_lost_kicking": 0.4803
+    "decisions": 74,
+    "go": 13,
+    "clear_spots": 24,
+    "clear_go": 9,
+    "agreed": 45,
+    "wins_lost": 0.5281,
+    "wins_lost_kicking": 0.528
   },
   "seasons": [
     {
@@ -34,55 +34,55 @@
       "teams": [
         "BAL"
       ],
-      "decisions": 68,
-      "go": 11,
-      "clear_spots": 20,
-      "clear_go": 7,
-      "agreed": 41,
-      "wins_lost": 0.4805,
-      "wins_lost_kicking": 0.4803
+      "decisions": 74,
+      "go": 13,
+      "clear_spots": 24,
+      "clear_go": 9,
+      "agreed": 45,
+      "wins_lost": 0.5281,
+      "wins_lost_kicking": 0.528
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 8,
-      "go_rate": null,
-      "model_go_rate": null,
-      "league_n": 238,
-      "league_go_rate": 0.7647
+      "n": 10,
+      "go_rate": 0.8,
+      "model_go_rate": 0.9,
+      "league_n": 262,
+      "league_go_rate": 0.7634
     },
     {
       "bucket": "2-3",
       "n": 11,
       "go_rate": 0.3636,
       "model_go_rate": 0.8182,
-      "league_n": 318,
-      "league_go_rate": 0.327
+      "league_n": 338,
+      "league_go_rate": 0.3343
     },
     {
       "bucket": "4-6",
-      "n": 17,
-      "go_rate": 0.0,
-      "model_go_rate": 0.5882,
-      "league_n": 487,
-      "league_go_rate": 0.1294
+      "n": 18,
+      "go_rate": 0.0556,
+      "model_go_rate": 0.6111,
+      "league_n": 514,
+      "league_go_rate": 0.1284
     },
     {
       "bucket": "7-10",
-      "n": 16,
+      "n": 17,
       "go_rate": 0.0,
-      "model_go_rate": 0.5,
-      "league_n": 529,
-      "league_go_rate": 0.0718
+      "model_go_rate": 0.5294,
+      "league_n": 582,
+      "league_go_rate": 0.0739
     },
     {
       "bucket": "11+",
-      "n": 16,
+      "n": 18,
       "go_rate": 0.0,
-      "model_go_rate": 0.125,
-      "league_n": 536,
-      "league_go_rate": 0.0634
+      "model_go_rate": 0.1111,
+      "league_n": 584,
+      "league_go_rate": 0.0651
     }
   ],
   "worst": [
@@ -377,6 +377,54 @@
       }
     },
     {
+      "play_uid": "2026_11_BAL_CAR_4473",
+      "game_id": "2026_11_BAL_CAR",
+      "season": 2026,
+      "week": 11,
+      "posteam": "BAL",
+      "defteam": "CAR",
+      "qtr": 4,
+      "clock": "00:59",
+      "posteam_score": 33,
+      "defteam_score": 35,
+      "ydstogo": 1,
+      "is_goal_to_go": false,
+      "yardline_label": "BAL 31",
+      "decision": "go",
+      "recommendation": "go",
+      "wp_go": 0.2477,
+      "wp_punt": 0.1185,
+      "wp_fg": 0.0284,
+      "wp_lost": 0.0,
+      "is_converted": true,
+      "is_fg_made": null,
+      "play_description": "(:59) 11-J.Brissett up the middle to BAL 32 for 1 yard (3-P.Umanmielen).",
+      "expected_go_rate": 0.8117,
+      "value_vs_typical": 0.0243,
+      "situation": "4th & 1 at BAL 31",
+      "input": {
+        "season": 2026,
+        "qtr": 4,
+        "scoreDiff": -2,
+        "gameSeconds": 59,
+        "halfSeconds": 59,
+        "ydstogo": 1,
+        "yardline100": 69,
+        "goalToGo": false,
+        "posTimeouts": 2,
+        "defTimeouts": 2,
+        "home": -1,
+        "spread": -2.5,
+        "receives2hKickoff": false,
+        "offEpa": -0.06532383070770498,
+        "defEpa": -0.0203643522594187,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2026_10_LAC_BAL_3713",
       "game_id": "2026_10_LAC_BAL",
       "season": 2026,
@@ -514,54 +562,6 @@
         "receives2hKickoff": false,
         "offEpa": 0.13800379236147509,
         "defEpa": -0.04168349623987219,
-        "indoors": false,
-        "turf": false,
-        "windMph": 8.0,
-        "tempF": 59.0
-      }
-    },
-    {
-      "play_uid": "2026_06_BAL_CLE_321",
-      "game_id": "2026_06_BAL_CLE",
-      "season": 2026,
-      "week": 6,
-      "posteam": "BAL",
-      "defteam": "CLE",
-      "qtr": 1,
-      "clock": "08:14",
-      "posteam_score": 0,
-      "defteam_score": 0,
-      "ydstogo": 2,
-      "is_goal_to_go": true,
-      "yardline_label": "CLE 2",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.6321,
-      "wp_punt": 0.5496,
-      "wp_fg": 0.6095,
-      "wp_lost": 0.0,
-      "is_converted": true,
-      "is_fg_made": null,
-      "play_description": "(8:14) 5-T.Huntley pass short middle to 85-J.Cuevas for 2 yards, TOUCHDOWN [53-C.Williams].",
-      "expected_go_rate": 0.4864,
-      "value_vs_typical": 0.0116,
-      "situation": "4th & goal at CLE 2",
-      "input": {
-        "season": 2026,
-        "qtr": 1,
-        "scoreDiff": 0,
-        "gameSeconds": 3194,
-        "halfSeconds": 1394,
-        "ydstogo": 2,
-        "yardline100": 2,
-        "goalToGo": true,
-        "posTimeouts": 2,
-        "defTimeouts": 3,
-        "home": -1,
-        "spread": 3.0,
-        "receives2hKickoff": false,
-        "offEpa": 0.16023836344801873,
-        "defEpa": -0.04625097327110842,
         "indoors": false,
         "turf": false,
         "windMph": 8.0,

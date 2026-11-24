@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 70,
-    "go": 16,
-    "clear_spots": 13,
-    "clear_go": 8,
-    "agreed": 54,
-    "wins_lost": 0.1929,
-    "wins_lost_kicking": 0.1912
+    "decisions": 78,
+    "go": 18,
+    "clear_spots": 15,
+    "clear_go": 9,
+    "agreed": 58,
+    "wins_lost": 0.2216,
+    "wins_lost_kicking": 0.22
   },
   "out_of_sample": {
-    "decisions": 70,
-    "go": 16,
-    "clear_spots": 13,
-    "clear_go": 8,
-    "agreed": 54,
-    "wins_lost": 0.1929,
-    "wins_lost_kicking": 0.1912
+    "decisions": 78,
+    "go": 18,
+    "clear_spots": 15,
+    "clear_go": 9,
+    "agreed": 58,
+    "wins_lost": 0.2216,
+    "wins_lost_kicking": 0.22
   },
   "seasons": [
     {
@@ -34,55 +34,55 @@
       "teams": [
         "LV"
       ],
-      "decisions": 70,
-      "go": 16,
-      "clear_spots": 13,
-      "clear_go": 8,
-      "agreed": 54,
-      "wins_lost": 0.1929,
-      "wins_lost_kicking": 0.1912
+      "decisions": 78,
+      "go": 18,
+      "clear_spots": 15,
+      "clear_go": 9,
+      "agreed": 58,
+      "wins_lost": 0.2216,
+      "wins_lost_kicking": 0.22
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 7,
+      "n": 8,
       "go_rate": null,
       "model_go_rate": null,
-      "league_n": 238,
-      "league_go_rate": 0.7647
+      "league_n": 262,
+      "league_go_rate": 0.7634
     },
     {
       "bucket": "2-3",
-      "n": 10,
-      "go_rate": 0.4,
-      "model_go_rate": 0.6,
-      "league_n": 318,
-      "league_go_rate": 0.327
+      "n": 12,
+      "go_rate": 0.4167,
+      "model_go_rate": 0.6667,
+      "league_n": 338,
+      "league_go_rate": 0.3343
     },
     {
       "bucket": "4-6",
       "n": 15,
       "go_rate": 0.2,
       "model_go_rate": 0.6,
-      "league_n": 487,
-      "league_go_rate": 0.1294
+      "league_n": 514,
+      "league_go_rate": 0.1284
     },
     {
       "bucket": "7-10",
-      "n": 17,
-      "go_rate": 0.1176,
-      "model_go_rate": 0.2941,
-      "league_n": 529,
-      "league_go_rate": 0.0718
+      "n": 20,
+      "go_rate": 0.1,
+      "model_go_rate": 0.35,
+      "league_n": 582,
+      "league_go_rate": 0.0739
     },
     {
       "bucket": "11+",
-      "n": 21,
-      "go_rate": 0.0476,
-      "model_go_rate": 0.0476,
-      "league_n": 536,
-      "league_go_rate": 0.0634
+      "n": 23,
+      "go_rate": 0.087,
+      "model_go_rate": 0.087,
+      "league_n": 584,
+      "league_go_rate": 0.0651
     }
   ],
   "worst": [
@@ -279,47 +279,47 @@
       }
     },
     {
-      "play_uid": "2026_09_LV_SF_499",
-      "game_id": "2026_09_LV_SF",
+      "play_uid": "2026_11_LV_DEN_350",
+      "game_id": "2026_11_LV_DEN",
       "season": 2026,
-      "week": 9,
+      "week": 11,
       "posteam": "LV",
-      "defteam": "SF",
+      "defteam": "DEN",
       "qtr": 1,
-      "clock": "08:29",
+      "clock": "10:17",
       "posteam_score": 0,
-      "defteam_score": 7,
-      "ydstogo": 3,
+      "defteam_score": 0,
+      "ydstogo": 1,
       "is_goal_to_go": false,
-      "yardline_label": "LV 44",
+      "yardline_label": "LV 22",
       "decision": "punt",
       "recommendation": "go",
-      "wp_go": 0.1418,
-      "wp_punt": 0.1309,
-      "wp_fg": 0.1038,
-      "wp_lost": 0.011,
+      "wp_go": 0.1922,
+      "wp_punt": 0.1758,
+      "wp_fg": 0.1345,
+      "wp_lost": 0.0164,
       "is_converted": null,
       "is_fg_made": null,
-      "play_description": "(8:29) 6-A.Cole punts 45 yards to SF 11, Center-47-A.Ward, out of bounds.",
-      "expected_go_rate": 0.0485,
-      "value_vs_typical": -0.0005,
-      "situation": "4th & 3 at LV 44",
+      "play_description": "(10:17) 6-A.Cole punts 2 yards to LV 24, Center-47-A.Ward, downed by LV-20-I.Pola-Mao.",
+      "expected_go_rate": 0.0637,
+      "value_vs_typical": -0.001,
+      "situation": "4th & 1 at LV 22",
       "input": {
         "season": 2026,
         "qtr": 1,
-        "scoreDiff": -7,
-        "gameSeconds": 3209,
-        "halfSeconds": 1409,
-        "ydstogo": 3,
-        "yardline100": 56,
+        "scoreDiff": 0,
+        "gameSeconds": 3317,
+        "halfSeconds": 1517,
+        "ydstogo": 1,
+        "yardline100": 78,
         "goalToGo": false,
-        "posTimeouts": 3,
+        "posTimeouts": 2,
         "defTimeouts": 3,
         "home": -1,
-        "spread": -8.5,
+        "spread": -11.5,
         "receives2hKickoff": true,
-        "offEpa": 0.046194452351209045,
-        "defEpa": -0.010791621049852484,
+        "offEpa": 0.014993315840996809,
+        "defEpa": -0.025019537772595194,
         "indoors": false,
         "turf": false,
         "windMph": 8.0,

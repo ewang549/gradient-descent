@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 875,
-    "go": 157,
-    "clear_spots": 193,
-    "clear_go": 85,
-    "agreed": 584,
-    "wins_lost": 3.7528,
-    "wins_lost_kicking": 3.4718
+    "decisions": 883,
+    "go": 159,
+    "clear_spots": 196,
+    "clear_go": 87,
+    "agreed": 591,
+    "wins_lost": 3.798,
+    "wins_lost_kicking": 3.517
   },
   "out_of_sample": {
-    "decisions": 368,
-    "go": 64,
-    "clear_spots": 93,
-    "clear_go": 45,
-    "agreed": 244,
-    "wins_lost": 1.641,
-    "wins_lost_kicking": 1.5114
+    "decisions": 376,
+    "go": 66,
+    "clear_spots": 96,
+    "clear_go": 47,
+    "agreed": 251,
+    "wins_lost": 1.6862,
+    "wins_lost_kicking": 1.5566
   },
   "seasons": [
     {
@@ -139,55 +139,55 @@
       "teams": [
         "CIN"
       ],
-      "decisions": 43,
-      "go": 5,
-      "clear_spots": 13,
-      "clear_go": 5,
-      "agreed": 24,
-      "wins_lost": 0.2784,
-      "wins_lost_kicking": 0.2644
+      "decisions": 51,
+      "go": 7,
+      "clear_spots": 16,
+      "clear_go": 7,
+      "agreed": 31,
+      "wins_lost": 0.3236,
+      "wins_lost_kicking": 0.3096
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 90,
-      "go_rate": 0.6889,
-      "model_go_rate": 0.9111,
-      "league_n": 3378,
-      "league_go_rate": 0.6983
+      "n": 91,
+      "go_rate": 0.6923,
+      "model_go_rate": 0.9121,
+      "league_n": 3402,
+      "league_go_rate": 0.6987
     },
     {
       "bucket": "2-3",
-      "n": 131,
-      "go_rate": 0.3435,
-      "model_go_rate": 0.7557,
-      "league_n": 4376,
-      "league_go_rate": 0.3243
+      "n": 132,
+      "go_rate": 0.3485,
+      "model_go_rate": 0.7576,
+      "league_n": 4396,
+      "league_go_rate": 0.3248
     },
     {
       "bucket": "4-6",
-      "n": 197,
-      "go_rate": 0.1421,
-      "model_go_rate": 0.5635,
-      "league_n": 6565,
-      "league_go_rate": 0.1532
+      "n": 199,
+      "go_rate": 0.1407,
+      "model_go_rate": 0.5578,
+      "league_n": 6592,
+      "league_go_rate": 0.1531
     },
     {
       "bucket": "7-10",
-      "n": 221,
-      "go_rate": 0.0543,
-      "model_go_rate": 0.2941,
-      "league_n": 7334,
+      "n": 223,
+      "go_rate": 0.0538,
+      "model_go_rate": 0.296,
+      "league_n": 7387,
       "league_go_rate": 0.0843
     },
     {
       "bucket": "11+",
-      "n": 236,
-      "go_rate": 0.0424,
-      "model_go_rate": 0.0636,
-      "league_n": 7353,
-      "league_go_rate": 0.0556
+      "n": 238,
+      "go_rate": 0.042,
+      "model_go_rate": 0.063,
+      "league_n": 7401,
+      "league_go_rate": 0.0558
     }
   ],
   "worst": [
@@ -530,6 +530,54 @@
       }
     },
     {
+      "play_uid": "2026_11_CIN_WAS_3966",
+      "game_id": "2026_11_CIN_WAS",
+      "season": 2026,
+      "week": 11,
+      "posteam": "CIN",
+      "defteam": "WAS",
+      "qtr": 4,
+      "clock": "00:50",
+      "posteam_score": 17,
+      "defteam_score": 19,
+      "ydstogo": 14,
+      "is_goal_to_go": false,
+      "yardline_label": "WAS 37",
+      "decision": "field_goal",
+      "recommendation": "field_goal",
+      "wp_go": 0.2522,
+      "wp_punt": 0.1976,
+      "wp_fg": 0.4497,
+      "wp_lost": 0.0,
+      "is_converted": null,
+      "is_fg_made": true,
+      "play_description": "(:50) 2-E.McPherson 56 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",
+      "expected_go_rate": 0.1715,
+      "value_vs_typical": 0.0339,
+      "situation": "4th & 14 at WAS 37",
+      "input": {
+        "season": 2026,
+        "qtr": 4,
+        "scoreDiff": -2,
+        "gameSeconds": 50,
+        "halfSeconds": 50,
+        "ydstogo": 14,
+        "yardline100": 37,
+        "goalToGo": false,
+        "posTimeouts": 2,
+        "defTimeouts": 0,
+        "home": -1,
+        "spread": 6.0,
+        "receives2hKickoff": false,
+        "offEpa": 0.19315892759225708,
+        "defEpa": 0.035520990312893186,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2020_08_TEN_CIN_1719",
       "game_id": "2020_08_TEN_CIN",
       "season": 2020,
@@ -623,54 +671,6 @@
         "turf": true,
         "windMph": 3.0,
         "tempF": 85.0
-      }
-    },
-    {
-      "play_uid": "2024_10_CIN_BAL_383",
-      "game_id": "2024_10_CIN_BAL",
-      "season": 2024,
-      "week": 10,
-      "posteam": "CIN",
-      "defteam": "BAL",
-      "qtr": 1,
-      "clock": "09:34",
-      "posteam_score": 0,
-      "defteam_score": 0,
-      "ydstogo": 2,
-      "is_goal_to_go": true,
-      "yardline_label": "BAL 2",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.3708,
-      "wp_punt": 0.2937,
-      "wp_fg": 0.3279,
-      "wp_lost": 0.0,
-      "is_converted": true,
-      "is_fg_made": null,
-      "play_description": "(9:34) (Shotgun) 9-J.Burrow pass incomplete short middle to 30-C.Brown [99-O.Oweh]. PENALTY on BAL-21-B.Stephens, Defensive Holding, 1 yard, enforced at BAL 2 - No Play.",
-      "expected_go_rate": 0.4769,
-      "value_vs_typical": 0.0224,
-      "situation": "4th & goal at BAL 2",
-      "input": {
-        "season": 2024,
-        "qtr": 1,
-        "scoreDiff": 0,
-        "gameSeconds": 3274,
-        "halfSeconds": 1474,
-        "ydstogo": 2,
-        "yardline100": 2,
-        "goalToGo": true,
-        "posTimeouts": 3,
-        "defTimeouts": 1,
-        "home": -1,
-        "spread": -6.0,
-        "receives2hKickoff": false,
-        "offEpa": 0.10678568052277261,
-        "defEpa": 0.044367512586224234,
-        "indoors": false,
-        "turf": false,
-        "windMph": 6.0,
-        "tempF": 69.0
       }
     }
   ]

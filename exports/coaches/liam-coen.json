@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 171,
-    "go": 35,
-    "clear_spots": 39,
-    "clear_go": 19,
-    "agreed": 113,
-    "wins_lost": 0.6847,
-    "wins_lost_kicking": 0.621
+    "decisions": 180,
+    "go": 37,
+    "clear_spots": 43,
+    "clear_go": 20,
+    "agreed": 118,
+    "wins_lost": 0.7763,
+    "wins_lost_kicking": 0.7125
   },
   "out_of_sample": {
-    "decisions": 171,
-    "go": 35,
-    "clear_spots": 39,
-    "clear_go": 19,
-    "agreed": 113,
-    "wins_lost": 0.6847,
-    "wins_lost_kicking": 0.621
+    "decisions": 180,
+    "go": 37,
+    "clear_spots": 43,
+    "clear_go": 20,
+    "agreed": 118,
+    "wins_lost": 0.7763,
+    "wins_lost_kicking": 0.7125
   },
   "seasons": [
     {
@@ -49,55 +49,55 @@
       "teams": [
         "JAX"
       ],
-      "decisions": 51,
-      "go": 6,
-      "clear_spots": 12,
-      "clear_go": 3,
-      "agreed": 29,
-      "wins_lost": 0.3085,
-      "wins_lost_kicking": 0.2889
+      "decisions": 60,
+      "go": 8,
+      "clear_spots": 16,
+      "clear_go": 4,
+      "agreed": 34,
+      "wins_lost": 0.4,
+      "wins_lost_kicking": 0.3804
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 24,
-      "go_rate": 0.7083,
-      "model_go_rate": 0.8333,
-      "league_n": 724,
-      "league_go_rate": 0.7749
+      "n": 26,
+      "go_rate": 0.7308,
+      "model_go_rate": 0.8462,
+      "league_n": 748,
+      "league_go_rate": 0.7741
     },
     {
       "bucket": "2-3",
       "n": 27,
       "go_rate": 0.3704,
       "model_go_rate": 0.8519,
-      "league_n": 917,
-      "league_go_rate": 0.3762
+      "league_n": 937,
+      "league_go_rate": 0.3778
     },
     {
       "bucket": "4-6",
-      "n": 36,
-      "go_rate": 0.1111,
-      "model_go_rate": 0.4444,
-      "league_n": 1361,
-      "league_go_rate": 0.1712
+      "n": 37,
+      "go_rate": 0.1081,
+      "model_go_rate": 0.4595,
+      "league_n": 1388,
+      "league_go_rate": 0.17
     },
     {
       "bucket": "7-10",
-      "n": 40,
-      "go_rate": 0.075,
-      "model_go_rate": 0.375,
-      "league_n": 1489,
-      "league_go_rate": 0.0792
+      "n": 43,
+      "go_rate": 0.0698,
+      "model_go_rate": 0.4186,
+      "league_n": 1542,
+      "league_go_rate": 0.0798
     },
     {
       "bucket": "11+",
-      "n": 44,
-      "go_rate": 0.0227,
-      "model_go_rate": 0.0682,
-      "league_n": 1493,
-      "league_go_rate": 0.0549
+      "n": 47,
+      "go_rate": 0.0213,
+      "model_go_rate": 0.0638,
+      "league_n": 1541,
+      "league_go_rate": 0.0558
     }
   ],
   "worst": [
@@ -294,51 +294,51 @@
       }
     },
     {
-      "play_uid": "2026_04_JAX_CIN_3342",
-      "game_id": "2026_04_JAX_CIN",
+      "play_uid": "2026_11_JAX_NYG_4811",
+      "game_id": "2026_11_JAX_NYG",
       "season": 2026,
-      "week": 4,
+      "week": 11,
       "posteam": "JAX",
-      "defteam": "CIN",
+      "defteam": "NYG",
       "qtr": 4,
-      "clock": "11:47",
-      "posteam_score": 16,
-      "defteam_score": 10,
-      "ydstogo": 5,
-      "is_goal_to_go": false,
-      "yardline_label": "CIN 41",
-      "decision": "punt",
+      "clock": "03:43",
+      "posteam_score": 15,
+      "defteam_score": 23,
+      "ydstogo": 8,
+      "is_goal_to_go": true,
+      "yardline_label": "NYG 8",
+      "decision": "field_goal",
       "recommendation": "go",
-      "wp_go": 0.7821,
-      "wp_punt": 0.7506,
-      "wp_fg": 0.752,
-      "wp_lost": 0.0316,
+      "wp_go": 0.179,
+      "wp_punt": 0.0649,
+      "wp_fg": 0.1429,
+      "wp_lost": 0.0361,
       "is_converted": null,
-      "is_fg_made": null,
-      "play_description": "(11:47) 9-L.Cooke punts 41 yards to end zone, Center-46-R.Matiscik, Touchback.",
-      "expected_go_rate": 0.1804,
-      "value_vs_typical": -0.0069,
-      "situation": "4th & 5 at CIN 41",
+      "is_fg_made": true,
+      "play_description": "(3:43) 39-C.Little 26 yard field goal is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",
+      "expected_go_rate": 0.2371,
+      "value_vs_typical": -0.0086,
+      "situation": "4th & goal at NYG 8",
       "input": {
         "season": 2026,
         "qtr": 4,
-        "scoreDiff": 6,
-        "gameSeconds": 707,
-        "halfSeconds": 707,
-        "ydstogo": 5,
-        "yardline100": 41,
-        "goalToGo": false,
-        "posTimeouts": 2,
-        "defTimeouts": 3,
+        "scoreDiff": -8,
+        "gameSeconds": 223,
+        "halfSeconds": 223,
+        "ydstogo": 8,
+        "yardline100": 8,
+        "goalToGo": true,
+        "posTimeouts": 1,
+        "defTimeouts": 2,
         "home": -1,
-        "spread": -2.5,
+        "spread": 6.0,
         "receives2hKickoff": false,
-        "offEpa": 0.1444494280355426,
-        "defEpa": -0.0026591603681003274,
+        "offEpa": 0.11104062497704871,
+        "defEpa": -0.04643201189553318,
         "indoors": false,
-        "turf": true,
-        "windMph": 4.0,
-        "tempF": 70.0
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
       }
     }
   ],

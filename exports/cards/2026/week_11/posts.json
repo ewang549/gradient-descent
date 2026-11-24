@@ -1,0 +1,14 @@
+{
+  "season": 2026,
+  "week": 11,
+  "posts": [
+    {
+      "card": "worst-call.png",
+      "text": "The costliest 4th-down call of Week 11: Zac Taylor punted on 4th & 7 at CIN 43, up 1 on WAS with 8:38 left.\n\nGoing for it: 63.5% win probability. What CIN did: 59.0%. That's 4.5 points given away."
+    },
+    {
+      "card": "leaderboard.png",
+      "text": "Wins given away on 4th down through Week 11: win probability lost vs the model's best call, summed over every graded call (1.00 = one win).\n\nFewest: LaFleur (GB) 0.13, Brady (BUF) 0.14\nMost: Minter (BAL) 0.53, Payton (DEN) 0.47\n\nMin 30 calls."
+    }
+  ]
+}

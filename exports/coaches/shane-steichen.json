@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 441,
-    "go": 101,
-    "clear_spots": 117,
+    "decisions": 448,
+    "go": 102,
+    "clear_spots": 118,
     "clear_go": 56,
-    "agreed": 299,
-    "wins_lost": 1.932,
-    "wins_lost_kicking": 1.7849
+    "agreed": 304,
+    "wins_lost": 2.0088,
+    "wins_lost_kicking": 1.8408
   },
   "out_of_sample": {
-    "decisions": 441,
-    "go": 101,
-    "clear_spots": 117,
+    "decisions": 448,
+    "go": 102,
+    "clear_spots": 118,
     "clear_go": 56,
-    "agreed": 299,
-    "wins_lost": 1.932,
-    "wins_lost_kicking": 1.7849
+    "agreed": 304,
+    "wins_lost": 2.0088,
+    "wins_lost_kicking": 1.8408
   },
   "seasons": [
     {
@@ -79,55 +79,55 @@
       "teams": [
         "IND"
       ],
-      "decisions": 84,
-      "go": 20,
-      "clear_spots": 25,
+      "decisions": 91,
+      "go": 21,
+      "clear_spots": 26,
       "clear_go": 9,
-      "agreed": 51,
-      "wins_lost": 0.4584,
-      "wins_lost_kicking": 0.4325
+      "agreed": 56,
+      "wins_lost": 0.5352,
+      "wins_lost_kicking": 0.4884
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 70,
-      "go_rate": 0.6857,
-      "model_go_rate": 0.9571,
-      "league_n": 1663,
-      "league_go_rate": 0.7354
+      "n": 71,
+      "go_rate": 0.6761,
+      "model_go_rate": 0.9577,
+      "league_n": 1697,
+      "league_go_rate": 0.7336
     },
     {
       "bucket": "2-3",
-      "n": 61,
-      "go_rate": 0.3607,
-      "model_go_rate": 0.7541,
-      "league_n": 2156,
-      "league_go_rate": 0.3618
+      "n": 62,
+      "go_rate": 0.371,
+      "model_go_rate": 0.7419,
+      "league_n": 2190,
+      "league_go_rate": 0.3616
     },
     {
       "bucket": "4-6",
-      "n": 93,
-      "go_rate": 0.1505,
-      "model_go_rate": 0.5054,
-      "league_n": 3163,
-      "league_go_rate": 0.1625
+      "n": 94,
+      "go_rate": 0.1489,
+      "model_go_rate": 0.5,
+      "league_n": 3224,
+      "league_go_rate": 0.1613
     },
     {
       "bucket": "7-10",
-      "n": 124,
-      "go_rate": 0.0565,
-      "model_go_rate": 0.2984,
-      "league_n": 3596,
-      "league_go_rate": 0.0795
+      "n": 127,
+      "go_rate": 0.0551,
+      "model_go_rate": 0.2913,
+      "league_n": 3651,
+      "league_go_rate": 0.0792
     },
     {
       "bucket": "11+",
-      "n": 93,
-      "go_rate": 0.1075,
-      "model_go_rate": 0.1613,
-      "league_n": 3578,
-      "league_go_rate": 0.057
+      "n": 94,
+      "go_rate": 0.1064,
+      "model_go_rate": 0.1596,
+      "league_n": 3624,
+      "league_go_rate": 0.0568
     }
   ],
   "worst": [
@@ -324,49 +324,49 @@
       }
     },
     {
-      "play_uid": "2025_18_IND_HOU_4215",
-      "game_id": "2025_18_IND_HOU",
-      "season": 2025,
-      "week": 18,
+      "play_uid": "2026_12_NYG_IND_3699",
+      "game_id": "2026_12_NYG_IND",
+      "season": 2026,
+      "week": 12,
       "posteam": "IND",
-      "defteam": "HOU",
+      "defteam": "NYG",
       "qtr": 4,
-      "clock": "02:42",
-      "posteam_score": 27,
-      "defteam_score": 29,
-      "ydstogo": 2,
+      "clock": "04:58",
+      "posteam_score": 30,
+      "defteam_score": 34,
+      "ydstogo": 1,
       "is_goal_to_go": false,
-      "yardline_label": "HOU 4",
-      "decision": "field_goal",
+      "yardline_label": "IND 35",
+      "decision": "punt",
       "recommendation": "go",
-      "wp_go": 0.3611,
-      "wp_punt": 0.158,
-      "wp_fg": 0.3068,
-      "wp_lost": 0.0544,
+      "wp_go": 0.2329,
+      "wp_punt": 0.1769,
+      "wp_fg": 0.094,
+      "wp_lost": 0.056,
       "is_converted": null,
-      "is_fg_made": true,
-      "play_description": "(2:42) 10-B.Grupe 22 yard field goal is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez.",
-      "expected_go_rate": 0.4159,
-      "value_vs_typical": -0.0226,
-      "situation": "4th & 2 at HOU 4",
+      "is_fg_made": null,
+      "play_description": "(4:58) 8-R.Sanchez punts 47 yards to NYG 18, Center-46-L.Rhodes, fair catch by 80-X.Gipson.",
+      "expected_go_rate": 0.8674,
+      "value_vs_typical": -0.0485,
+      "situation": "4th & 1 at IND 35",
       "input": {
-        "season": 2025,
+        "season": 2026,
         "qtr": 4,
-        "scoreDiff": -2,
-        "gameSeconds": 162,
-        "halfSeconds": 162,
-        "ydstogo": 2,
-        "yardline100": 4,
+        "scoreDiff": -4,
+        "gameSeconds": 298,
+        "halfSeconds": 298,
+        "ydstogo": 1,
+        "yardline100": 65,
         "goalToGo": false,
         "posTimeouts": 3,
         "defTimeouts": 3,
-        "home": -1,
-        "spread": -9.5,
+        "home": 1,
+        "spread": -4.5,
         "receives2hKickoff": false,
-        "offEpa": -0.044148770183609944,
-        "defEpa": -0.11279296072239746,
+        "offEpa": -0.1756161307364481,
+        "defEpa": -0.08557436672730578,
         "indoors": true,
-        "turf": true,
+        "turf": false,
         "windMph": 0.0,
         "tempF": 70.0
       }

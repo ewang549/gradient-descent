@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 11,
-  "generated_at": "2026-11-24T22:26:07+00:00",
+  "generated_at": "2026-12-02T10:50:14+00:00",
   "games": {
     "scheduled": 13,
     "final": 13,
@@ -978,7 +978,7 @@
         "spread": 2.5,
         "receives2hKickoff": false,
         "offEpa": 0.013218091286209665,
-        "defEpa": 0.03308063061158055,
+        "defEpa": 0.03308143308447676,
         "indoors": false,
         "turf": false,
         "windMph": 8.0,

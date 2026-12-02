@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 74,
-    "go": 13,
-    "clear_spots": 24,
-    "clear_go": 9,
-    "agreed": 45,
-    "wins_lost": 0.5281,
-    "wins_lost_kicking": 0.528
+    "decisions": 82,
+    "go": 14,
+    "clear_spots": 29,
+    "clear_go": 10,
+    "agreed": 48,
+    "wins_lost": 0.5971,
+    "wins_lost_kicking": 0.597
   },
   "out_of_sample": {
-    "decisions": 74,
-    "go": 13,
-    "clear_spots": 24,
-    "clear_go": 9,
-    "agreed": 45,
-    "wins_lost": 0.5281,
-    "wins_lost_kicking": 0.528
+    "decisions": 82,
+    "go": 14,
+    "clear_spots": 29,
+    "clear_go": 10,
+    "agreed": 48,
+    "wins_lost": 0.5971,
+    "wins_lost_kicking": 0.597
   },
   "seasons": [
     {
@@ -34,55 +34,55 @@
       "teams": [
         "BAL"
       ],
-      "decisions": 74,
-      "go": 13,
-      "clear_spots": 24,
-      "clear_go": 9,
-      "agreed": 45,
-      "wins_lost": 0.5281,
-      "wins_lost_kicking": 0.528
+      "decisions": 82,
+      "go": 14,
+      "clear_spots": 29,
+      "clear_go": 10,
+      "agreed": 48,
+      "wins_lost": 0.5971,
+      "wins_lost_kicking": 0.597
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 10,
-      "go_rate": 0.8,
-      "model_go_rate": 0.9,
-      "league_n": 262,
-      "league_go_rate": 0.7634
+      "n": 11,
+      "go_rate": 0.8182,
+      "model_go_rate": 0.9091,
+      "league_n": 296,
+      "league_go_rate": 0.75
     },
     {
       "bucket": "2-3",
       "n": 11,
       "go_rate": 0.3636,
       "model_go_rate": 0.8182,
-      "league_n": 338,
-      "league_go_rate": 0.3343
+      "league_n": 372,
+      "league_go_rate": 0.336
     },
     {
       "bucket": "4-6",
-      "n": 18,
-      "go_rate": 0.0556,
-      "model_go_rate": 0.6111,
-      "league_n": 514,
-      "league_go_rate": 0.1284
+      "n": 21,
+      "go_rate": 0.0476,
+      "model_go_rate": 0.619,
+      "league_n": 575,
+      "league_go_rate": 0.1252
     },
     {
       "bucket": "7-10",
-      "n": 17,
+      "n": 21,
       "go_rate": 0.0,
-      "model_go_rate": 0.5294,
-      "league_n": 582,
-      "league_go_rate": 0.0739
+      "model_go_rate": 0.5714,
+      "league_n": 637,
+      "league_go_rate": 0.0722
     },
     {
       "bucket": "11+",
       "n": 18,
       "go_rate": 0.0,
       "model_go_rate": 0.1111,
-      "league_n": 584,
-      "league_go_rate": 0.0651
+      "league_n": 630,
+      "league_go_rate": 0.0635
     }
   ],
   "worst": [
@@ -329,6 +329,54 @@
   ],
   "best": [
     {
+      "play_uid": "2026_12_BAL_HOU_3566",
+      "game_id": "2026_12_BAL_HOU",
+      "season": 2026,
+      "week": 12,
+      "posteam": "BAL",
+      "defteam": "HOU",
+      "qtr": 4,
+      "clock": "07:15",
+      "posteam_score": 23,
+      "defteam_score": 16,
+      "ydstogo": 1,
+      "is_goal_to_go": false,
+      "yardline_label": "BAL 24",
+      "decision": "go",
+      "recommendation": "go",
+      "wp_go": 0.7744,
+      "wp_punt": 0.6916,
+      "wp_fg": 0.551,
+      "wp_lost": 0.0,
+      "is_converted": true,
+      "is_fg_made": null,
+      "play_description": "(7:15) 11-J.Brissett up the middle to BAL 26 for 2 yards (72-T.Togiai; 98-S.Rankins).",
+      "expected_go_rate": 0.086,
+      "value_vs_typical": 0.0757,
+      "situation": "4th & 1 at BAL 24",
+      "input": {
+        "season": 2026,
+        "qtr": 4,
+        "scoreDiff": 7,
+        "gameSeconds": 435,
+        "halfSeconds": 435,
+        "ydstogo": 1,
+        "yardline100": 76,
+        "goalToGo": false,
+        "posTimeouts": 2,
+        "defTimeouts": 3,
+        "home": -1,
+        "spread": -6.5,
+        "receives2hKickoff": false,
+        "offEpa": -0.0784317357989082,
+        "defEpa": -0.020324627479651712,
+        "indoors": true,
+        "turf": false,
+        "windMph": 0.0,
+        "tempF": 70.0
+      }
+    },
+    {
       "play_uid": "2026_09_JAX_BAL_1409",
       "game_id": "2026_09_JAX_BAL",
       "season": 2026,
@@ -518,54 +566,6 @@
         "turf": false,
         "windMph": 0.0,
         "tempF": 70.0
-      }
-    },
-    {
-      "play_uid": "2026_07_CIN_BAL_2836",
-      "game_id": "2026_07_CIN_BAL",
-      "season": 2026,
-      "week": 7,
-      "posteam": "BAL",
-      "defteam": "CIN",
-      "qtr": 4,
-      "clock": "15:00",
-      "posteam_score": 13,
-      "defteam_score": 14,
-      "ydstogo": 2,
-      "is_goal_to_go": false,
-      "yardline_label": "CIN 12",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.5815,
-      "wp_punt": 0.4097,
-      "wp_fg": 0.5596,
-      "wp_lost": 0.0,
-      "is_converted": false,
-      "is_fg_made": null,
-      "play_description": "(15:00) (Shotgun) 5-T.Huntley pass incomplete short middle to 85-J.Cuevas.",
-      "expected_go_rate": 0.2625,
-      "value_vs_typical": 0.0161,
-      "situation": "4th & 2 at CIN 12",
-      "input": {
-        "season": 2026,
-        "qtr": 4,
-        "scoreDiff": -1,
-        "gameSeconds": 900,
-        "halfSeconds": 900,
-        "ydstogo": 2,
-        "yardline100": 12,
-        "goalToGo": false,
-        "posTimeouts": 3,
-        "defTimeouts": 3,
-        "home": 1,
-        "spread": -3.0,
-        "receives2hKickoff": false,
-        "offEpa": 0.13800379236147509,
-        "defEpa": -0.04168349623987219,
-        "indoors": false,
-        "turf": false,
-        "windMph": 8.0,
-        "tempF": 59.0
       }
     }
   ]

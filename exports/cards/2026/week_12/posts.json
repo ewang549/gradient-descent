@@ -1,0 +1,14 @@
+{
+  "season": 2026,
+  "week": 12,
+  "posts": [
+    {
+      "card": "worst-call.png",
+      "text": "The costliest 4th-down call of Week 12: Shane Steichen punted on 4th & 1 at IND 35, down 4 to NYG with 4:58 left.\n\nGoing for it: 23.3% win probability. What IND did: 17.7%. That's 5.6 points given away."
+    },
+    {
+      "card": "leaderboard.png",
+      "text": "Wins given away on 4th down through Week 12: win probability lost vs the model's best call, summed over every graded call (1.00 = one win).\n\nFewest: Brady (BUF) 0.15, Bowles (TB) 0.19\nMost: Minter (BAL) 0.60, Payton (DEN) 0.55\n\nMin 30 calls."
+    }
+  ]
+}

@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 72,
-    "go": 17,
-    "clear_spots": 16,
-    "clear_go": 8,
-    "agreed": 45,
-    "wins_lost": 0.1775,
-    "wins_lost_kicking": 0.1765
+    "decisions": 83,
+    "go": 19,
+    "clear_spots": 18,
+    "clear_go": 9,
+    "agreed": 51,
+    "wins_lost": 0.2287,
+    "wins_lost_kicking": 0.2277
   },
   "out_of_sample": {
-    "decisions": 72,
-    "go": 17,
-    "clear_spots": 16,
-    "clear_go": 8,
-    "agreed": 45,
-    "wins_lost": 0.1775,
-    "wins_lost_kicking": 0.1765
+    "decisions": 83,
+    "go": 19,
+    "clear_spots": 18,
+    "clear_go": 9,
+    "agreed": 51,
+    "wins_lost": 0.2287,
+    "wins_lost_kicking": 0.2277
   },
   "seasons": [
     {
@@ -34,58 +34,106 @@
       "teams": [
         "MIA"
       ],
-      "decisions": 72,
-      "go": 17,
-      "clear_spots": 16,
-      "clear_go": 8,
-      "agreed": 45,
-      "wins_lost": 0.1775,
-      "wins_lost_kicking": 0.1765
+      "decisions": 83,
+      "go": 19,
+      "clear_spots": 18,
+      "clear_go": 9,
+      "agreed": 51,
+      "wins_lost": 0.2287,
+      "wins_lost_kicking": 0.2277
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 5,
+      "n": 6,
       "go_rate": null,
       "model_go_rate": null,
-      "league_n": 262,
-      "league_go_rate": 0.7634
+      "league_n": 296,
+      "league_go_rate": 0.75
     },
     {
       "bucket": "2-3",
-      "n": 12,
+      "n": 14,
       "go_rate": 0.5,
-      "model_go_rate": 0.9167,
-      "league_n": 338,
-      "league_go_rate": 0.3343
+      "model_go_rate": 0.9286,
+      "league_n": 372,
+      "league_go_rate": 0.336
     },
     {
       "bucket": "4-6",
-      "n": 16,
-      "go_rate": 0.1875,
-      "model_go_rate": 0.8125,
-      "league_n": 514,
-      "league_go_rate": 0.1284
+      "n": 17,
+      "go_rate": 0.2353,
+      "model_go_rate": 0.8235,
+      "league_n": 575,
+      "league_go_rate": 0.1252
     },
     {
       "bucket": "7-10",
-      "n": 19,
+      "n": 23,
       "go_rate": 0.0,
-      "model_go_rate": 0.5263,
-      "league_n": 582,
-      "league_go_rate": 0.0739
+      "model_go_rate": 0.5652,
+      "league_n": 637,
+      "league_go_rate": 0.0722
     },
     {
       "bucket": "11+",
-      "n": 20,
-      "go_rate": 0.15,
-      "model_go_rate": 0.2,
-      "league_n": 584,
-      "league_go_rate": 0.0651
+      "n": 23,
+      "go_rate": 0.1304,
+      "model_go_rate": 0.1739,
+      "league_n": 630,
+      "league_go_rate": 0.0635
     }
   ],
   "worst": [
+    {
+      "play_uid": "2026_12_NYJ_MIA_934",
+      "game_id": "2026_12_NYJ_MIA",
+      "season": 2026,
+      "week": 12,
+      "posteam": "MIA",
+      "defteam": "NYJ",
+      "qtr": 1,
+      "clock": "03:50",
+      "posteam_score": 0,
+      "defteam_score": 3,
+      "ydstogo": 1,
+      "is_goal_to_go": false,
+      "yardline_label": "MIA 33",
+      "decision": "punt",
+      "recommendation": "go",
+      "wp_go": 0.2937,
+      "wp_punt": 0.2603,
+      "wp_fg": 0.1911,
+      "wp_lost": 0.0334,
+      "is_converted": null,
+      "is_fg_made": null,
+      "play_description": "(3:50) 31-J.Browning punts 41 yards to NYJ 26, Center-46-T.Addington, fair catch by 32-I.Davis.",
+      "expected_go_rate": 0.2343,
+      "value_vs_typical": -0.0078,
+      "situation": "4th & 1 at MIA 33",
+      "input": {
+        "season": 2026,
+        "qtr": 1,
+        "scoreDiff": -3,
+        "gameSeconds": 2930,
+        "halfSeconds": 1130,
+        "ydstogo": 1,
+        "yardline100": 67,
+        "goalToGo": false,
+        "posTimeouts": 3,
+        "defTimeouts": 3,
+        "home": 1,
+        "spread": -6.5,
+        "receives2hKickoff": true,
+        "offEpa": -0.07416007060232756,
+        "defEpa": 0.12002967009750339,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
     {
       "play_uid": "2026_01_MIA_LV_1543",
       "game_id": "2026_01_MIA_LV",
@@ -276,54 +324,6 @@
         "turf": false,
         "windMph": 5.0,
         "tempF": 69.0
-      }
-    },
-    {
-      "play_uid": "2026_04_MIA_MIN_3717",
-      "game_id": "2026_04_MIA_MIN",
-      "season": 2026,
-      "week": 4,
-      "posteam": "MIA",
-      "defteam": "MIN",
-      "qtr": 4,
-      "clock": "05:48",
-      "posteam_score": 10,
-      "defteam_score": 15,
-      "ydstogo": 8,
-      "is_goal_to_go": false,
-      "yardline_label": "MIA 20",
-      "decision": "punt",
-      "recommendation": "go",
-      "wp_go": 0.0699,
-      "wp_punt": 0.0564,
-      "wp_fg": 0.0305,
-      "wp_lost": 0.0135,
-      "is_converted": null,
-      "is_fg_made": null,
-      "play_description": "(5:48) 48-B.Pinion punts 46 yards to MIN 34, Center-46-T.Addington, fair catch by 4-M.Price. PENALTY on MIN-82-J.Jones, Illegal Blindside Block, 15 yards, enforced at MIN 34.",
-      "expected_go_rate": 0.0465,
-      "value_vs_typical": -0.0006,
-      "situation": "4th & 8 at MIA 20",
-      "input": {
-        "season": 2026,
-        "qtr": 4,
-        "scoreDiff": -5,
-        "gameSeconds": 348,
-        "halfSeconds": 348,
-        "ydstogo": 8,
-        "yardline100": 80,
-        "goalToGo": false,
-        "posTimeouts": 2,
-        "defTimeouts": 3,
-        "home": -1,
-        "spread": -10.0,
-        "receives2hKickoff": false,
-        "offEpa": -0.06205977157018134,
-        "defEpa": -0.2274427721103131,
-        "indoors": true,
-        "turf": true,
-        "windMph": 0.0,
-        "tempF": 70.0
       }
     }
   ],

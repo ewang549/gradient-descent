@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 203,
-    "go": 56,
-    "clear_spots": 68,
-    "clear_go": 38,
-    "agreed": 141,
-    "wins_lost": 0.9095,
-    "wins_lost_kicking": 0.8313
+    "decisions": 209,
+    "go": 59,
+    "clear_spots": 72,
+    "clear_go": 41,
+    "agreed": 146,
+    "wins_lost": 0.9292,
+    "wins_lost_kicking": 0.8511
   },
   "out_of_sample": {
-    "decisions": 203,
-    "go": 56,
-    "clear_spots": 68,
-    "clear_go": 38,
-    "agreed": 141,
-    "wins_lost": 0.9095,
-    "wins_lost_kicking": 0.8313
+    "decisions": 209,
+    "go": 59,
+    "clear_spots": 72,
+    "clear_go": 41,
+    "agreed": 146,
+    "wins_lost": 0.9292,
+    "wins_lost_kicking": 0.8511
   },
   "seasons": [
     {
@@ -49,55 +49,55 @@
       "teams": [
         "CHI"
       ],
-      "decisions": 68,
-      "go": 20,
-      "clear_spots": 18,
-      "clear_go": 12,
-      "agreed": 51,
-      "wins_lost": 0.2058,
-      "wins_lost_kicking": 0.1725
+      "decisions": 74,
+      "go": 23,
+      "clear_spots": 22,
+      "clear_go": 15,
+      "agreed": 56,
+      "wins_lost": 0.2255,
+      "wins_lost_kicking": 0.1923
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 25,
-      "go_rate": 0.88,
+      "n": 26,
+      "go_rate": 0.8846,
       "model_go_rate": 1.0,
-      "league_n": 748,
-      "league_go_rate": 0.7741
+      "league_n": 782,
+      "league_go_rate": 0.7685
     },
     {
       "bucket": "2-3",
-      "n": 39,
-      "go_rate": 0.4359,
-      "model_go_rate": 0.641,
-      "league_n": 937,
-      "league_go_rate": 0.3778
+      "n": 41,
+      "go_rate": 0.4634,
+      "model_go_rate": 0.6585,
+      "league_n": 971,
+      "league_go_rate": 0.3769
     },
     {
       "bucket": "4-6",
-      "n": 52,
-      "go_rate": 0.2692,
-      "model_go_rate": 0.6731,
-      "league_n": 1388,
-      "league_go_rate": 0.17
+      "n": 53,
+      "go_rate": 0.2642,
+      "model_go_rate": 0.6792,
+      "league_n": 1449,
+      "league_go_rate": 0.167
     },
     {
       "bucket": "7-10",
       "n": 47,
       "go_rate": 0.0426,
       "model_go_rate": 0.3404,
-      "league_n": 1542,
-      "league_go_rate": 0.0798
+      "league_n": 1597,
+      "league_go_rate": 0.0789
     },
     {
       "bucket": "11+",
-      "n": 40,
-      "go_rate": 0.025,
-      "model_go_rate": 0.025,
-      "league_n": 1541,
-      "league_go_rate": 0.0558
+      "n": 42,
+      "go_rate": 0.0238,
+      "model_go_rate": 0.0238,
+      "league_n": 1587,
+      "league_go_rate": 0.0555
     }
   ],
   "worst": [
@@ -488,6 +488,54 @@
       }
     },
     {
+      "play_uid": "2026_12_CHI_DET_3590",
+      "game_id": "2026_12_CHI_DET",
+      "season": 2026,
+      "week": 12,
+      "posteam": "CHI",
+      "defteam": "DET",
+      "qtr": 4,
+      "clock": "13:19",
+      "posteam_score": 24,
+      "defteam_score": 29,
+      "ydstogo": 3,
+      "is_goal_to_go": false,
+      "yardline_label": "CHI 42",
+      "decision": "go",
+      "recommendation": "go",
+      "wp_go": 0.2628,
+      "wp_punt": 0.2353,
+      "wp_fg": 0.1704,
+      "wp_lost": 0.0,
+      "is_converted": true,
+      "is_fg_made": null,
+      "play_description": "(13:19) (Shotgun) 18-C.Williams pass short right to 15-R.Odunze to CHI 47 for 5 yards (23-R.Ya-Sin).",
+      "expected_go_rate": 0.0891,
+      "value_vs_typical": 0.025,
+      "situation": "4th & 3 at CHI 42",
+      "input": {
+        "season": 2026,
+        "qtr": 4,
+        "scoreDiff": -5,
+        "gameSeconds": 799,
+        "halfSeconds": 799,
+        "ydstogo": 3,
+        "yardline100": 58,
+        "goalToGo": false,
+        "posTimeouts": 3,
+        "defTimeouts": 3,
+        "home": -1,
+        "spread": 1.5,
+        "receives2hKickoff": false,
+        "offEpa": 0.007866272236768126,
+        "defEpa": 0.02024472792506328,
+        "indoors": true,
+        "turf": false,
+        "windMph": 0.0,
+        "tempF": 70.0
+      }
+    },
+    {
       "play_uid": "2025_10_NYG_CHI_1667",
       "game_id": "2025_10_NYG_CHI",
       "season": 2025,
@@ -533,54 +581,6 @@
         "turf": false,
         "windMph": 10.0,
         "tempF": 33.0
-      }
-    },
-    {
-      "play_uid": "2025_20_LA_CHI_880",
-      "game_id": "2025_20_LA_CHI",
-      "season": 2025,
-      "week": 20,
-      "posteam": "CHI",
-      "defteam": "LA",
-      "qtr": 2,
-      "clock": "15:00",
-      "posteam_score": 0,
-      "defteam_score": 7,
-      "ydstogo": 3,
-      "is_goal_to_go": true,
-      "yardline_label": "LA 3",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.2749,
-      "wp_punt": 0.2303,
-      "wp_fg": 0.2404,
-      "wp_lost": 0.0,
-      "is_converted": true,
-      "is_fg_made": null,
-      "play_description": "(15:00) (Shotgun) 18-C.Williams pass short middle to 2-D.Moore for 3 yards, TOUCHDOWN.",
-      "expected_go_rate": 0.3336,
-      "value_vs_typical": 0.023,
-      "situation": "4th & goal at LA 3",
-      "input": {
-        "season": 2025,
-        "qtr": 2,
-        "scoreDiff": -7,
-        "gameSeconds": 2700,
-        "halfSeconds": 900,
-        "ydstogo": 3,
-        "yardline100": 3,
-        "goalToGo": true,
-        "posTimeouts": 2,
-        "defTimeouts": 2,
-        "home": 1,
-        "spread": -3.5,
-        "receives2hKickoff": false,
-        "offEpa": 0.0878242826900589,
-        "defEpa": -0.011926409314670117,
-        "indoors": false,
-        "turf": false,
-        "windMph": 6.0,
-        "tempF": 19.0
       }
     }
   ]

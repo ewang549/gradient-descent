@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 177,
-    "go": 53,
-    "clear_spots": 67,
+    "decisions": 182,
+    "go": 55,
+    "clear_spots": 68,
     "clear_go": 41,
-    "agreed": 113,
-    "wins_lost": 0.9147,
-    "wins_lost_kicking": 0.8539
+    "agreed": 116,
+    "wins_lost": 0.9633,
+    "wins_lost_kicking": 0.9025
   },
   "out_of_sample": {
-    "decisions": 177,
-    "go": 53,
-    "clear_spots": 67,
+    "decisions": 182,
+    "go": 55,
+    "clear_spots": 68,
     "clear_go": 41,
-    "agreed": 113,
-    "wins_lost": 0.9147,
-    "wins_lost_kicking": 0.8539
+    "agreed": 116,
+    "wins_lost": 0.9633,
+    "wins_lost_kicking": 0.9025
   },
   "seasons": [
     {
@@ -49,30 +49,30 @@
       "teams": [
         "DAL"
       ],
-      "decisions": 71,
-      "go": 20,
-      "clear_spots": 27,
+      "decisions": 76,
+      "go": 22,
+      "clear_spots": 28,
       "clear_go": 16,
-      "agreed": 49,
-      "wins_lost": 0.3969,
-      "wins_lost_kicking": 0.3361
+      "agreed": 52,
+      "wins_lost": 0.4455,
+      "wins_lost_kicking": 0.3847
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 21,
-      "go_rate": 0.9048,
+      "n": 22,
+      "go_rate": 0.8636,
       "model_go_rate": 1.0,
-      "league_n": 782,
-      "league_go_rate": 0.7685
+      "league_n": 802,
+      "league_go_rate": 0.7668
     },
     {
       "bucket": "2-3",
-      "n": 29,
-      "go_rate": 0.6552,
-      "model_go_rate": 0.9655,
-      "league_n": 971,
+      "n": 32,
+      "go_rate": 0.6562,
+      "model_go_rate": 0.9375,
+      "league_n": 1003,
       "league_go_rate": 0.3769
     },
     {
@@ -80,24 +80,24 @@
       "n": 56,
       "go_rate": 0.1786,
       "model_go_rate": 0.7679,
-      "league_n": 1449,
-      "league_go_rate": 0.167
+      "league_n": 1483,
+      "league_go_rate": 0.1666
     },
     {
       "bucket": "7-10",
-      "n": 38,
-      "go_rate": 0.0789,
-      "model_go_rate": 0.4474,
-      "league_n": 1597,
-      "league_go_rate": 0.0789
+      "n": 39,
+      "go_rate": 0.0769,
+      "model_go_rate": 0.4615,
+      "league_n": 1648,
+      "league_go_rate": 0.0771
     },
     {
       "bucket": "11+",
       "n": 33,
       "go_rate": 0.0606,
       "model_go_rate": 0.1212,
-      "league_n": 1587,
-      "league_go_rate": 0.0555
+      "league_n": 1634,
+      "league_go_rate": 0.0545
     }
   ],
   "worst": [
@@ -294,51 +294,51 @@
       }
     },
     {
-      "play_uid": "2025_08_DAL_DEN_2032",
-      "game_id": "2025_08_DAL_DEN",
-      "season": 2025,
-      "week": 8,
+      "play_uid": "2026_13_DAL_SEA_712",
+      "game_id": "2026_13_DAL_SEA",
+      "season": 2026,
+      "week": 13,
       "posteam": "DAL",
-      "defteam": "DEN",
-      "qtr": 2,
-      "clock": "02:25",
-      "posteam_score": 10,
-      "defteam_score": 20,
+      "defteam": "SEA",
+      "qtr": 1,
+      "clock": "04:58",
+      "posteam_score": 7,
+      "defteam_score": 7,
       "ydstogo": 1,
       "is_goal_to_go": false,
-      "yardline_label": "DAL 29",
-      "decision": "punt",
+      "yardline_label": "SEA 11",
+      "decision": "field_goal",
       "recommendation": "go",
-      "wp_go": 0.1971,
-      "wp_punt": 0.1556,
-      "wp_fg": 0.1047,
-      "wp_lost": 0.0415,
+      "wp_go": 0.4203,
+      "wp_punt": 0.3314,
+      "wp_fg": 0.3752,
+      "wp_lost": 0.0451,
       "is_converted": null,
-      "is_fg_made": null,
-      "play_description": "(2:25) 5-B.Anger punts 56 yards to DEN 15, Center-44-T.Sieg. 19-M.Mims ran ob at DEN 28 for 13 yards (86-L.Schoonmaker).",
-      "expected_go_rate": 0.2959,
-      "value_vs_typical": -0.0123,
-      "situation": "4th & 1 at DAL 29",
+      "is_fg_made": true,
+      "play_description": "(4:58) 17-B.Aubrey 29 yard field goal is GOOD, Center-44-T.Sieg, Holder-5-B.Anger.",
+      "expected_go_rate": 0.8172,
+      "value_vs_typical": -0.0369,
+      "situation": "4th & 1 at SEA 11",
       "input": {
-        "season": 2025,
-        "qtr": 2,
-        "scoreDiff": -10,
-        "gameSeconds": 1945,
-        "halfSeconds": 145,
+        "season": 2026,
+        "qtr": 1,
+        "scoreDiff": 0,
+        "gameSeconds": 2998,
+        "halfSeconds": 1198,
         "ydstogo": 1,
-        "yardline100": 71,
+        "yardline100": 11,
         "goalToGo": false,
-        "posTimeouts": 2,
-        "defTimeouts": 2,
+        "posTimeouts": 3,
+        "defTimeouts": 3,
         "home": -1,
-        "spread": -3.5,
-        "receives2hKickoff": true,
-        "offEpa": 0.15742267326939338,
-        "defEpa": -0.014203409636964448,
+        "spread": -5.5,
+        "receives2hKickoff": false,
+        "offEpa": 0.13194646098577423,
+        "defEpa": -0.07288439479265107,
         "indoors": false,
         "turf": false,
-        "windMph": 4.0,
-        "tempF": 67.0
+        "windMph": 8.0,
+        "tempF": 59.0
       }
     }
   ],

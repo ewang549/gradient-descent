@@ -1,0 +1,14 @@
+{
+  "season": 2026,
+  "week": 13,
+  "posts": [
+    {
+      "card": "worst-call.png",
+      "text": "The costliest 4th-down call of Week 13: Andy Reid kicked a 34-yard field goal on 4th & 2 at LA 16, down 4 to LA in the 2nd quarter.\n\nGoing for it: 41.5% win probability. What KC did: 35.8%. That's 5.7 points given away."
+    },
+    {
+      "card": "leaderboard.png",
+      "text": "Wins given away on 4th down through Week 13: win probability lost vs the model's best call, summed over every graded call (1.00 = one win).\n\nFewest: Bowles (TB) 0.19, Brady (BUF) 0.20\nMost: Minter (BAL) 0.60, Quinn (WAS) 0.56\n\nMin 30 calls."
+    }
+  ]
+}

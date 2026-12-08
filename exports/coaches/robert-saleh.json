@@ -14,22 +14,22 @@
     }
   ],
   "career": {
-    "decisions": 612,
-    "go": 128,
-    "clear_spots": 123,
-    "clear_go": 51,
-    "agreed": 429,
-    "wins_lost": 2.1099,
-    "wins_lost_kicking": 1.8609
+    "decisions": 621,
+    "go": 130,
+    "clear_spots": 126,
+    "clear_go": 53,
+    "agreed": 437,
+    "wins_lost": 2.1248,
+    "wins_lost_kicking": 1.8758
   },
   "out_of_sample": {
-    "decisions": 346,
-    "go": 73,
-    "clear_spots": 68,
-    "clear_go": 31,
-    "agreed": 246,
-    "wins_lost": 1.1511,
-    "wins_lost_kicking": 0.9895
+    "decisions": 355,
+    "go": 75,
+    "clear_spots": 71,
+    "clear_go": 33,
+    "agreed": 254,
+    "wins_lost": 1.166,
+    "wins_lost_kicking": 1.0044
   },
   "seasons": [
     {
@@ -99,55 +99,55 @@
       "teams": [
         "TEN"
       ],
-      "decisions": 73,
-      "go": 17,
-      "clear_spots": 15,
-      "clear_go": 5,
-      "agreed": 44,
-      "wins_lost": 0.3028,
-      "wins_lost_kicking": 0.2969
+      "decisions": 82,
+      "go": 19,
+      "clear_spots": 18,
+      "clear_go": 7,
+      "agreed": 52,
+      "wins_lost": 0.3177,
+      "wins_lost_kicking": 0.3118
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 70,
-      "go_rate": 0.5714,
-      "model_go_rate": 0.9143,
-      "league_n": 2144,
+      "n": 72,
+      "go_rate": 0.5833,
+      "model_go_rate": 0.9167,
+      "league_n": 2164,
       "league_go_rate": 0.6996
     },
     {
       "bucket": "2-3",
-      "n": 81,
-      "go_rate": 0.358,
-      "model_go_rate": 0.6914,
-      "league_n": 2816,
-      "league_go_rate": 0.3281
+      "n": 83,
+      "go_rate": 0.3494,
+      "model_go_rate": 0.6867,
+      "league_n": 2848,
+      "league_go_rate": 0.3287
     },
     {
       "bucket": "4-6",
-      "n": 130,
-      "go_rate": 0.2385,
-      "model_go_rate": 0.4385,
-      "league_n": 4119,
+      "n": 132,
+      "go_rate": 0.2348,
+      "model_go_rate": 0.4318,
+      "league_n": 4153,
       "league_go_rate": 0.1462
     },
     {
       "bucket": "7-10",
-      "n": 156,
-      "go_rate": 0.1218,
-      "model_go_rate": 0.3397,
-      "league_n": 4603,
-      "league_go_rate": 0.0841
+      "n": 158,
+      "go_rate": 0.1203,
+      "model_go_rate": 0.3354,
+      "league_n": 4654,
+      "league_go_rate": 0.0834
     },
     {
       "bucket": "11+",
-      "n": 175,
-      "go_rate": 0.0514,
-      "model_go_rate": 0.12,
-      "league_n": 4629,
-      "league_go_rate": 0.0575
+      "n": 176,
+      "go_rate": 0.0511,
+      "model_go_rate": 0.1193,
+      "league_n": 4676,
+      "league_go_rate": 0.0571
     }
   ],
   "worst": [
@@ -586,51 +586,51 @@
       }
     },
     {
-      "play_uid": "2022_13_NYJ_MIN_4012",
-      "game_id": "2022_13_NYJ_MIN",
-      "season": 2022,
+      "play_uid": "2026_13_WAS_TEN_3253",
+      "game_id": "2026_13_WAS_TEN",
+      "season": 2026,
       "week": 13,
-      "posteam": "NYJ",
-      "defteam": "MIN",
+      "posteam": "TEN",
+      "defteam": "WAS",
       "qtr": 4,
-      "clock": "03:48",
-      "posteam_score": 22,
-      "defteam_score": 27,
-      "ydstogo": 10,
+      "clock": "11:46",
+      "posteam_score": 20,
+      "defteam_score": 17,
+      "ydstogo": 1,
       "is_goal_to_go": false,
-      "yardline_label": "MIN 47",
+      "yardline_label": "TEN 39",
       "decision": "go",
       "recommendation": "go",
-      "wp_go": 0.1792,
-      "wp_punt": 0.132,
-      "wp_fg": 0.1182,
+      "wp_go": 0.6261,
+      "wp_punt": 0.5879,
+      "wp_fg": 0.442,
       "wp_lost": 0.0,
       "is_converted": true,
       "is_fg_made": null,
-      "play_description": "(3:48) (Shotgun) 5-M.White pass deep middle to 84-C.Davis to MIN 16 for 31 yards (24-C.Bynum).",
-      "expected_go_rate": 0.4755,
-      "value_vs_typical": 0.0248,
-      "situation": "4th & 10 at MIN 47",
+      "play_description": "(11:46) (No Huddle, Shotgun) 20-T.Pollard up the middle to TEN 40 for 1 yard (39-J.Reaves; 52-S.Styles). Washington challenged the first down ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",
+      "expected_go_rate": 0.3345,
+      "value_vs_typical": 0.0254,
+      "situation": "4th & 1 at TEN 39",
       "input": {
-        "season": 2022,
+        "season": 2026,
         "qtr": 4,
-        "scoreDiff": -5,
-        "gameSeconds": 228,
-        "halfSeconds": 228,
-        "ydstogo": 10,
-        "yardline100": 47,
+        "scoreDiff": 3,
+        "gameSeconds": 706,
+        "halfSeconds": 706,
+        "ydstogo": 1,
+        "yardline100": 61,
         "goalToGo": false,
         "posTimeouts": 3,
         "defTimeouts": 3,
-        "home": -1,
-        "spread": -3.0,
+        "home": 1,
+        "spread": -3.5,
         "receives2hKickoff": false,
-        "offEpa": -0.012300406365861213,
-        "defEpa": 0.010372101957685132,
-        "indoors": true,
-        "turf": true,
-        "windMph": 0.0,
-        "tempF": 70.0
+        "offEpa": -0.041882301922789494,
+        "defEpa": -0.0039544085928355024,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
       }
     }
   ]

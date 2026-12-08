@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 209,
+    "decisions": 219,
     "go": 59,
     "clear_spots": 72,
     "clear_go": 41,
-    "agreed": 146,
-    "wins_lost": 0.9292,
-    "wins_lost_kicking": 0.8511
+    "agreed": 154,
+    "wins_lost": 0.9322,
+    "wins_lost_kicking": 0.854
   },
   "out_of_sample": {
-    "decisions": 209,
+    "decisions": 219,
     "go": 59,
     "clear_spots": 72,
     "clear_go": 41,
-    "agreed": 146,
-    "wins_lost": 0.9292,
-    "wins_lost_kicking": 0.8511
+    "agreed": 154,
+    "wins_lost": 0.9322,
+    "wins_lost_kicking": 0.854
   },
   "seasons": [
     {
@@ -49,13 +49,13 @@
       "teams": [
         "CHI"
       ],
-      "decisions": 74,
+      "decisions": 84,
       "go": 23,
       "clear_spots": 22,
       "clear_go": 15,
-      "agreed": 56,
-      "wins_lost": 0.2255,
-      "wins_lost_kicking": 0.1923
+      "agreed": 64,
+      "wins_lost": 0.2285,
+      "wins_lost_kicking": 0.1952
     }
   ],
   "buckets": [
@@ -64,40 +64,40 @@
       "n": 26,
       "go_rate": 0.8846,
       "model_go_rate": 1.0,
-      "league_n": 782,
-      "league_go_rate": 0.7685
+      "league_n": 802,
+      "league_go_rate": 0.7668
     },
     {
       "bucket": "2-3",
-      "n": 41,
-      "go_rate": 0.4634,
-      "model_go_rate": 0.6585,
-      "league_n": 971,
+      "n": 43,
+      "go_rate": 0.4419,
+      "model_go_rate": 0.6512,
+      "league_n": 1003,
       "league_go_rate": 0.3769
     },
     {
       "bucket": "4-6",
-      "n": 53,
-      "go_rate": 0.2642,
-      "model_go_rate": 0.6792,
-      "league_n": 1449,
-      "league_go_rate": 0.167
+      "n": 56,
+      "go_rate": 0.25,
+      "model_go_rate": 0.6607,
+      "league_n": 1483,
+      "league_go_rate": 0.1666
     },
     {
       "bucket": "7-10",
-      "n": 47,
-      "go_rate": 0.0426,
-      "model_go_rate": 0.3404,
-      "league_n": 1597,
-      "league_go_rate": 0.0789
+      "n": 51,
+      "go_rate": 0.0392,
+      "model_go_rate": 0.3137,
+      "league_n": 1648,
+      "league_go_rate": 0.0771
     },
     {
       "bucket": "11+",
-      "n": 42,
-      "go_rate": 0.0238,
-      "model_go_rate": 0.0238,
-      "league_n": 1587,
-      "league_go_rate": 0.0555
+      "n": 43,
+      "go_rate": 0.0233,
+      "model_go_rate": 0.0233,
+      "league_n": 1634,
+      "league_go_rate": 0.0545
     }
   ],
   "worst": [

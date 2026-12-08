@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 91,
+    "decisions": 98,
     "go": 14,
-    "clear_spots": 26,
+    "clear_spots": 27,
     "clear_go": 9,
-    "agreed": 61,
-    "wins_lost": 0.4338,
-    "wins_lost_kicking": 0.4306
+    "agreed": 67,
+    "wins_lost": 0.4678,
+    "wins_lost_kicking": 0.4647
   },
   "out_of_sample": {
-    "decisions": 91,
+    "decisions": 98,
     "go": 14,
-    "clear_spots": 26,
+    "clear_spots": 27,
     "clear_go": 9,
-    "agreed": 61,
-    "wins_lost": 0.4338,
-    "wins_lost_kicking": 0.4306
+    "agreed": 67,
+    "wins_lost": 0.4678,
+    "wins_lost_kicking": 0.4647
   },
   "seasons": [
     {
@@ -34,13 +34,13 @@
       "teams": [
         "CLE"
       ],
-      "decisions": 91,
+      "decisions": 98,
       "go": 14,
-      "clear_spots": 26,
+      "clear_spots": 27,
       "clear_go": 9,
-      "agreed": 61,
-      "wins_lost": 0.4338,
-      "wins_lost_kicking": 0.4306
+      "agreed": 67,
+      "wins_lost": 0.4678,
+      "wins_lost_kicking": 0.4647
     }
   ],
   "buckets": [
@@ -49,40 +49,40 @@
       "n": 9,
       "go_rate": null,
       "model_go_rate": null,
-      "league_n": 296,
-      "league_go_rate": 0.75
+      "league_n": 316,
+      "league_go_rate": 0.7468
     },
     {
       "bucket": "2-3",
-      "n": 12,
-      "go_rate": 0.25,
-      "model_go_rate": 0.9167,
-      "league_n": 372,
-      "league_go_rate": 0.336
+      "n": 13,
+      "go_rate": 0.2308,
+      "model_go_rate": 0.9231,
+      "league_n": 404,
+      "league_go_rate": 0.3391
     },
     {
       "bucket": "4-6",
-      "n": 24,
-      "go_rate": 0.1667,
-      "model_go_rate": 0.375,
-      "league_n": 575,
-      "league_go_rate": 0.1252
+      "n": 25,
+      "go_rate": 0.16,
+      "model_go_rate": 0.36,
+      "league_n": 609,
+      "league_go_rate": 0.1264
     },
     {
       "bucket": "7-10",
-      "n": 20,
+      "n": 23,
       "go_rate": 0.0,
-      "model_go_rate": 0.35,
-      "league_n": 637,
-      "league_go_rate": 0.0722
+      "model_go_rate": 0.3043,
+      "league_n": 688,
+      "league_go_rate": 0.0683
     },
     {
       "bucket": "11+",
-      "n": 26,
-      "go_rate": 0.0769,
-      "model_go_rate": 0.1538,
-      "league_n": 630,
-      "league_go_rate": 0.0635
+      "n": 28,
+      "go_rate": 0.0714,
+      "model_go_rate": 0.1429,
+      "league_n": 677,
+      "league_go_rate": 0.0606
     }
   ],
   "worst": [
@@ -183,6 +183,54 @@
       }
     },
     {
+      "play_uid": "2026_13_CIN_CLE_1890",
+      "game_id": "2026_13_CIN_CLE",
+      "season": 2026,
+      "week": 13,
+      "posteam": "CLE",
+      "defteam": "CIN",
+      "qtr": 2,
+      "clock": "03:25",
+      "posteam_score": 14,
+      "defteam_score": 7,
+      "ydstogo": 3,
+      "is_goal_to_go": false,
+      "yardline_label": "CLE 42",
+      "decision": "punt",
+      "recommendation": "go",
+      "wp_go": 0.5128,
+      "wp_punt": 0.4788,
+      "wp_fg": 0.399,
+      "wp_lost": 0.034,
+      "is_converted": null,
+      "is_fg_made": null,
+      "play_description": "(3:25) 13-C.Bojorquez punts 40 yards to CIN 18, Center-50-R.Sunahara. 81-D.Meyers ran ob at CIN 28 for 10 yards (42-E.Mascarenas-Arnold).",
+      "expected_go_rate": 0.0655,
+      "value_vs_typical": -0.0022,
+      "situation": "4th & 3 at CLE 42",
+      "input": {
+        "season": 2026,
+        "qtr": 2,
+        "scoreDiff": 7,
+        "gameSeconds": 2005,
+        "halfSeconds": 205,
+        "ydstogo": 3,
+        "yardline100": 58,
+        "goalToGo": false,
+        "posTimeouts": 3,
+        "defTimeouts": 3,
+        "home": 1,
+        "spread": -7.0,
+        "receives2hKickoff": true,
+        "offEpa": -0.04677190505532965,
+        "defEpa": 0.03553941003569319,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2026_09_CLE_NO_3144",
       "game_id": "2026_09_CLE_NO",
       "season": 2026,
@@ -276,54 +324,6 @@
         "turf": false,
         "windMph": 8.0,
         "tempF": 59.0
-      }
-    },
-    {
-      "play_uid": "2026_04_PIT_CLE_3792",
-      "game_id": "2026_04_PIT_CLE",
-      "season": 2026,
-      "week": 4,
-      "posteam": "CLE",
-      "defteam": "PIT",
-      "qtr": 4,
-      "clock": "06:42",
-      "posteam_score": 21,
-      "defteam_score": 16,
-      "ydstogo": 2,
-      "is_goal_to_go": false,
-      "yardline_label": "PIT 26",
-      "decision": "field_goal",
-      "recommendation": "go",
-      "wp_go": 0.8409,
-      "wp_punt": 0.7706,
-      "wp_fg": 0.8143,
-      "wp_lost": 0.0266,
-      "is_converted": null,
-      "is_fg_made": true,
-      "play_description": "(6:42) 25-A.Szmyt 44 yard field goal is GOOD, Center-50-R.Sunahara, Holder-13-C.Bojorquez.",
-      "expected_go_rate": 0.1703,
-      "value_vs_typical": -0.0045,
-      "situation": "4th & 2 at PIT 26",
-      "input": {
-        "season": 2026,
-        "qtr": 4,
-        "scoreDiff": 5,
-        "gameSeconds": 402,
-        "halfSeconds": 402,
-        "ydstogo": 2,
-        "yardline100": 26,
-        "goalToGo": false,
-        "posTimeouts": 2,
-        "defTimeouts": 3,
-        "home": 1,
-        "spread": -2.5,
-        "receives2hKickoff": false,
-        "offEpa": -0.1359202075855399,
-        "defEpa": -0.00939422644160567,
-        "indoors": false,
-        "turf": false,
-        "windMph": 11.0,
-        "tempF": 77.0
       }
     }
   ],

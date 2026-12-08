@@ -14,20 +14,20 @@
     }
   ],
   "career": {
-    "decisions": 891,
+    "decisions": 895,
     "go": 114,
     "clear_spots": 194,
     "clear_go": 54,
-    "agreed": 600,
+    "agreed": 604,
     "wins_lost": 4.3886,
     "wins_lost_kicking": 4.2467
   },
   "out_of_sample": {
-    "decisions": 345,
+    "decisions": 349,
     "go": 61,
     "clear_spots": 83,
     "clear_go": 25,
-    "agreed": 228,
+    "agreed": 232,
     "wins_lost": 1.6895,
     "wins_lost_kicking": 1.6223
   },
@@ -129,11 +129,11 @@
       "teams": [
         "LAC"
       ],
-      "decisions": 89,
+      "decisions": 93,
       "go": 23,
       "clear_spots": 19,
       "clear_go": 7,
-      "agreed": 60,
+      "agreed": 64,
       "wins_lost": 0.348,
       "wins_lost_kicking": 0.3337
     }
@@ -144,40 +144,40 @@
       "n": 87,
       "go_rate": 0.4713,
       "model_go_rate": 0.931,
-      "league_n": 2960,
-      "league_go_rate": 0.5429
+      "league_n": 2980,
+      "league_go_rate": 0.544
     },
     {
       "bucket": "2-3",
       "n": 139,
       "go_rate": 0.1439,
       "model_go_rate": 0.741,
-      "league_n": 4017,
-      "league_go_rate": 0.2355
+      "league_n": 4049,
+      "league_go_rate": 0.2366
     },
     {
       "bucket": "4-6",
-      "n": 217,
-      "go_rate": 0.106,
-      "model_go_rate": 0.4332,
-      "league_n": 5841,
-      "league_go_rate": 0.1221
+      "n": 218,
+      "go_rate": 0.1055,
+      "model_go_rate": 0.4312,
+      "league_n": 5875,
+      "league_go_rate": 0.1222
     },
     {
       "bucket": "7-10",
-      "n": 230,
-      "go_rate": 0.0913,
-      "model_go_rate": 0.2913,
-      "league_n": 6593,
-      "league_go_rate": 0.0693
+      "n": 232,
+      "go_rate": 0.0905,
+      "model_go_rate": 0.2888,
+      "league_n": 6644,
+      "league_go_rate": 0.0689
     },
     {
       "bucket": "11+",
-      "n": 218,
-      "go_rate": 0.0413,
-      "model_go_rate": 0.0459,
-      "league_n": 6486,
-      "league_go_rate": 0.0472
+      "n": 219,
+      "go_rate": 0.0411,
+      "model_go_rate": 0.0457,
+      "league_n": 6533,
+      "league_go_rate": 0.047
     }
   ],
   "worst": [

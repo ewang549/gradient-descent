@@ -1,0 +1,14 @@
+{
+  "season": 2026,
+  "week": 14,
+  "posts": [
+    {
+      "card": "worst-call.png",
+      "text": "The costliest 4th-down call of Week 14: DeMeco Ryans punted on 4th & 8 at WAS 43, tied 19-19 with WAS with 1:53 left.\n\nGoing for it: 52.7% win probability. What HOU did: 47.4%. That's 5.4 points given away."
+    },
+    {
+      "card": "leaderboard.png",
+      "text": "Wins given away on 4th down through Week 14: win probability lost vs the model's best call, summed over every graded call (1.00 = one win).\n\nFewest: Bowles (TB) 0.20, Brady (BUF) 0.23\nMost: Minter (BAL) 0.61, Payton (DEN) 0.61\n\nMin 30 calls."
+    }
+  ]
+}

@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 91,
-    "go": 21,
-    "clear_spots": 18,
+    "decisions": 101,
+    "go": 26,
+    "clear_spots": 19,
     "clear_go": 9,
-    "agreed": 56,
-    "wins_lost": 0.2324,
-    "wins_lost_kicking": 0.2313
+    "agreed": 64,
+    "wins_lost": 0.2566,
+    "wins_lost_kicking": 0.2555
   },
   "out_of_sample": {
-    "decisions": 91,
-    "go": 21,
-    "clear_spots": 18,
+    "decisions": 101,
+    "go": 26,
+    "clear_spots": 19,
     "clear_go": 9,
-    "agreed": 56,
-    "wins_lost": 0.2324,
-    "wins_lost_kicking": 0.2313
+    "agreed": 64,
+    "wins_lost": 0.2566,
+    "wins_lost_kicking": 0.2555
   },
   "seasons": [
     {
@@ -34,55 +34,55 @@
       "teams": [
         "MIA"
       ],
-      "decisions": 91,
-      "go": 21,
-      "clear_spots": 18,
+      "decisions": 101,
+      "go": 26,
+      "clear_spots": 19,
       "clear_go": 9,
-      "agreed": 56,
-      "wins_lost": 0.2324,
-      "wins_lost_kicking": 0.2313
+      "agreed": 64,
+      "wins_lost": 0.2566,
+      "wins_lost_kicking": 0.2555
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 6,
+      "n": 8,
       "go_rate": null,
       "model_go_rate": null,
-      "league_n": 316,
-      "league_go_rate": 0.7468
+      "league_n": 335,
+      "league_go_rate": 0.7463
     },
     {
       "bucket": "2-3",
-      "n": 15,
-      "go_rate": 0.5333,
-      "model_go_rate": 0.8667,
-      "league_n": 404,
-      "league_go_rate": 0.3391
+      "n": 17,
+      "go_rate": 0.5882,
+      "model_go_rate": 0.8824,
+      "league_n": 438,
+      "league_go_rate": 0.3516
     },
     {
       "bucket": "4-6",
       "n": 18,
       "go_rate": 0.2778,
       "model_go_rate": 0.8333,
-      "league_n": 609,
-      "league_go_rate": 0.1264
+      "league_n": 647,
+      "league_go_rate": 0.1236
     },
     {
       "bucket": "7-10",
-      "n": 26,
-      "go_rate": 0.0,
-      "model_go_rate": 0.5769,
-      "league_n": 688,
-      "league_go_rate": 0.0683
+      "n": 30,
+      "go_rate": 0.0667,
+      "model_go_rate": 0.6,
+      "league_n": 738,
+      "league_go_rate": 0.0718
     },
     {
       "bucket": "11+",
-      "n": 26,
-      "go_rate": 0.1154,
-      "model_go_rate": 0.1538,
-      "league_n": 677,
-      "league_go_rate": 0.0606
+      "n": 28,
+      "go_rate": 0.1071,
+      "model_go_rate": 0.1429,
+      "league_n": 725,
+      "league_go_rate": 0.0621
     }
   ],
   "worst": [
@@ -279,51 +279,51 @@
       }
     },
     {
-      "play_uid": "2026_02_MIA_SF_297",
-      "game_id": "2026_02_MIA_SF",
+      "play_uid": "2026_14_CHI_MIA_565",
+      "game_id": "2026_14_CHI_MIA",
       "season": 2026,
-      "week": 2,
+      "week": 14,
       "posteam": "MIA",
-      "defteam": "SF",
+      "defteam": "CHI",
       "qtr": 1,
-      "clock": "10:32",
+      "clock": "07:20",
       "posteam_score": 0,
-      "defteam_score": 0,
+      "defteam_score": 3,
       "ydstogo": 7,
       "is_goal_to_go": false,
-      "yardline_label": "SF 33",
+      "yardline_label": "CHI 8",
       "decision": "field_goal",
       "recommendation": "go",
-      "wp_go": 0.1338,
-      "wp_punt": 0.1171,
-      "wp_fg": 0.1202,
-      "wp_lost": 0.0136,
+      "wp_go": 0.0544,
+      "wp_punt": 0.0344,
+      "wp_fg": 0.038,
+      "wp_lost": 0.0164,
       "is_converted": null,
-      "is_fg_made": false,
-      "play_description": "(10:32) 47-R.Patterson 51 yard field goal is No Good, Wide Right, Center-46-T.Addington, Holder-48-B.Pinion.",
-      "expected_go_rate": 0.0731,
-      "value_vs_typical": -0.001,
-      "situation": "4th & 7 at SF 33",
+      "is_fg_made": true,
+      "play_description": "(7:20) 38-D.Carlson 26 yard field goal is GOOD, Center-46-T.Addington, Holder-31-J.Browning.",
+      "expected_go_rate": 0.0163,
+      "value_vs_typical": -0.0003,
+      "situation": "4th & 7 at CHI 8",
       "input": {
         "season": 2026,
         "qtr": 1,
-        "scoreDiff": 0,
-        "gameSeconds": 3332,
-        "halfSeconds": 1532,
+        "scoreDiff": -3,
+        "gameSeconds": 3140,
+        "halfSeconds": 1340,
         "ydstogo": 7,
-        "yardline100": 33,
+        "yardline100": 8,
         "goalToGo": false,
-        "posTimeouts": 3,
+        "posTimeouts": 1,
         "defTimeouts": 3,
-        "home": -1,
-        "spread": -12.5,
-        "receives2hKickoff": false,
-        "offEpa": -0.06038964528636053,
-        "defEpa": 0.03461188334191871,
+        "home": 1,
+        "spread": -16.5,
+        "receives2hKickoff": true,
+        "offEpa": -0.07024536997964413,
+        "defEpa": -0.051372215041630406,
         "indoors": false,
         "turf": false,
-        "windMph": 5.0,
-        "tempF": 69.0
+        "windMph": 8.0,
+        "tempF": 59.0
       }
     }
   ],

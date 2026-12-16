@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 216,
-    "go": 57,
-    "clear_spots": 65,
-    "clear_go": 35,
-    "agreed": 145,
-    "wins_lost": 0.8452,
-    "wins_lost_kicking": 0.8169
+    "decisions": 221,
+    "go": 58,
+    "clear_spots": 67,
+    "clear_go": 36,
+    "agreed": 149,
+    "wins_lost": 0.8601,
+    "wins_lost_kicking": 0.8319
   },
   "out_of_sample": {
-    "decisions": 216,
-    "go": 57,
-    "clear_spots": 65,
-    "clear_go": 35,
-    "agreed": 145,
-    "wins_lost": 0.8452,
-    "wins_lost_kicking": 0.8169
+    "decisions": 221,
+    "go": 58,
+    "clear_spots": 67,
+    "clear_go": 36,
+    "agreed": 149,
+    "wins_lost": 0.8601,
+    "wins_lost_kicking": 0.8319
   },
   "seasons": [
     {
@@ -49,13 +49,13 @@
       "teams": [
         "NO"
       ],
-      "decisions": 87,
-      "go": 24,
-      "clear_spots": 29,
-      "clear_go": 17,
-      "agreed": 63,
-      "wins_lost": 0.287,
-      "wins_lost_kicking": 0.2785
+      "decisions": 92,
+      "go": 25,
+      "clear_spots": 31,
+      "clear_go": 18,
+      "agreed": 67,
+      "wins_lost": 0.302,
+      "wins_lost_kicking": 0.2934
     }
   ],
   "buckets": [
@@ -64,40 +64,40 @@
       "n": 37,
       "go_rate": 0.8378,
       "model_go_rate": 1.0,
-      "league_n": 802,
-      "league_go_rate": 0.7668
+      "league_n": 821,
+      "league_go_rate": 0.7661
     },
     {
       "bucket": "2-3",
-      "n": 26,
-      "go_rate": 0.4615,
-      "model_go_rate": 0.8846,
-      "league_n": 1003,
-      "league_go_rate": 0.3769
+      "n": 28,
+      "go_rate": 0.4643,
+      "model_go_rate": 0.8929,
+      "league_n": 1037,
+      "league_go_rate": 0.3809
     },
     {
       "bucket": "4-6",
       "n": 53,
       "go_rate": 0.1509,
       "model_go_rate": 0.5849,
-      "league_n": 1483,
-      "league_go_rate": 0.1666
+      "league_n": 1521,
+      "league_go_rate": 0.1644
     },
     {
       "bucket": "7-10",
-      "n": 44,
-      "go_rate": 0.0682,
-      "model_go_rate": 0.4773,
-      "league_n": 1648,
-      "league_go_rate": 0.0771
+      "n": 45,
+      "go_rate": 0.0667,
+      "model_go_rate": 0.4667,
+      "league_n": 1698,
+      "league_go_rate": 0.0783
     },
     {
       "bucket": "11+",
-      "n": 56,
-      "go_rate": 0.0536,
-      "model_go_rate": 0.1429,
-      "league_n": 1634,
-      "league_go_rate": 0.0545
+      "n": 58,
+      "go_rate": 0.0517,
+      "model_go_rate": 0.1379,
+      "league_n": 1682,
+      "league_go_rate": 0.0553
     }
   ],
   "worst": [
@@ -440,6 +440,54 @@
       }
     },
     {
+      "play_uid": "2026_14_NO_CAR_3984",
+      "game_id": "2026_14_NO_CAR",
+      "season": 2026,
+      "week": 14,
+      "posteam": "NO",
+      "defteam": "CAR",
+      "qtr": 4,
+      "clock": "06:42",
+      "posteam_score": 35,
+      "defteam_score": 45,
+      "ydstogo": 2,
+      "is_goal_to_go": false,
+      "yardline_label": "NO 31",
+      "decision": "go",
+      "recommendation": "go",
+      "wp_go": 0.0651,
+      "wp_punt": 0.0325,
+      "wp_fg": 0.021,
+      "wp_lost": 0.0,
+      "is_converted": false,
+      "is_fg_made": null,
+      "play_description": "(6:42) (Shotgun) 2-S.Rattler pass incomplete deep middle to 14-D.Vele.",
+      "expected_go_rate": 0.6329,
+      "value_vs_typical": 0.0119,
+      "situation": "4th & 2 at NO 31",
+      "input": {
+        "season": 2026,
+        "qtr": 4,
+        "scoreDiff": -10,
+        "gameSeconds": 402,
+        "halfSeconds": 402,
+        "ydstogo": 2,
+        "yardline100": 69,
+        "goalToGo": false,
+        "posTimeouts": 3,
+        "defTimeouts": 2,
+        "home": -1,
+        "spread": -6.0,
+        "receives2hKickoff": false,
+        "offEpa": -0.08213081054581284,
+        "defEpa": 0.06742763481181172,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2025_10_NO_CAR_2784",
       "game_id": "2025_10_NO_CAR",
       "season": 2025,
@@ -533,54 +581,6 @@
         "turf": false,
         "windMph": 10.0,
         "tempF": 79.0
-      }
-    },
-    {
-      "play_uid": "2025_16_NYJ_NO_1389",
-      "game_id": "2025_16_NYJ_NO",
-      "season": 2025,
-      "week": 16,
-      "posteam": "NO",
-      "defteam": "NYJ",
-      "qtr": 2,
-      "clock": "09:55",
-      "posteam_score": 6,
-      "defteam_score": 6,
-      "ydstogo": 1,
-      "is_goal_to_go": false,
-      "yardline_label": "NO 45",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.6636,
-      "wp_punt": 0.6361,
-      "wp_fg": 0.5634,
-      "wp_lost": 0.0,
-      "is_converted": false,
-      "is_fg_made": null,
-      "play_description": "(9:55) Direct snap to 7-T.Hill. 7-T.Hill up the middle to NO 45 for no gain (44-J.Sherwood).",
-      "expected_go_rate": 0.6418,
-      "value_vs_typical": 0.0098,
-      "situation": "4th & 1 at NO 45",
-      "input": {
-        "season": 2025,
-        "qtr": 2,
-        "scoreDiff": 0,
-        "gameSeconds": 2395,
-        "halfSeconds": 595,
-        "ydstogo": 1,
-        "yardline100": 55,
-        "goalToGo": false,
-        "posTimeouts": 3,
-        "defTimeouts": 3,
-        "home": 1,
-        "spread": 6.5,
-        "receives2hKickoff": false,
-        "offEpa": -0.13769627878344745,
-        "defEpa": 0.12192133449735194,
-        "indoors": true,
-        "turf": true,
-        "windMph": 0.0,
-        "tempF": 70.0
       }
     }
   ]

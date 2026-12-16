@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 72,
+    "decisions": 74,
     "go": 19,
-    "clear_spots": 23,
+    "clear_spots": 24,
     "clear_go": 15,
-    "agreed": 55,
-    "wins_lost": 0.2035,
-    "wins_lost_kicking": 0.1958
+    "agreed": 56,
+    "wins_lost": 0.2287,
+    "wins_lost_kicking": 0.2211
   },
   "out_of_sample": {
-    "decisions": 72,
+    "decisions": 74,
     "go": 19,
-    "clear_spots": 23,
+    "clear_spots": 24,
     "clear_go": 15,
-    "agreed": 55,
-    "wins_lost": 0.2035,
-    "wins_lost_kicking": 0.1958
+    "agreed": 56,
+    "wins_lost": 0.2287,
+    "wins_lost_kicking": 0.2211
   },
   "seasons": [
     {
@@ -34,13 +34,13 @@
       "teams": [
         "BUF"
       ],
-      "decisions": 72,
+      "decisions": 74,
       "go": 19,
-      "clear_spots": 23,
+      "clear_spots": 24,
       "clear_go": 15,
-      "agreed": 55,
-      "wins_lost": 0.2035,
-      "wins_lost_kicking": 0.1958
+      "agreed": 56,
+      "wins_lost": 0.2287,
+      "wins_lost_kicking": 0.2211
     }
   ],
   "buckets": [
@@ -49,40 +49,40 @@
       "n": 13,
       "go_rate": 0.9231,
       "model_go_rate": 0.9231,
-      "league_n": 316,
-      "league_go_rate": 0.7468
+      "league_n": 335,
+      "league_go_rate": 0.7463
     },
     {
       "bucket": "2-3",
       "n": 7,
       "go_rate": null,
       "model_go_rate": null,
-      "league_n": 404,
-      "league_go_rate": 0.3391
+      "league_n": 438,
+      "league_go_rate": 0.3516
     },
     {
       "bucket": "4-6",
       "n": 16,
       "go_rate": 0.125,
       "model_go_rate": 0.5625,
-      "league_n": 609,
-      "league_go_rate": 0.1264
+      "league_n": 647,
+      "league_go_rate": 0.1236
     },
     {
       "bucket": "7-10",
-      "n": 15,
-      "go_rate": 0.0667,
-      "model_go_rate": 0.4667,
-      "league_n": 688,
-      "league_go_rate": 0.0683
+      "n": 17,
+      "go_rate": 0.0588,
+      "model_go_rate": 0.4706,
+      "league_n": 738,
+      "league_go_rate": 0.0718
     },
     {
       "bucket": "11+",
       "n": 21,
       "go_rate": 0.0,
       "model_go_rate": 0.0,
-      "league_n": 677,
-      "league_go_rate": 0.0606
+      "league_n": 725,
+      "league_go_rate": 0.0621
     }
   ],
   "worst": [
@@ -231,6 +231,54 @@
       }
     },
     {
+      "play_uid": "2026_14_BUF_GB_1251",
+      "game_id": "2026_14_BUF_GB",
+      "season": 2026,
+      "week": 14,
+      "posteam": "BUF",
+      "defteam": "GB",
+      "qtr": 2,
+      "clock": "12:28",
+      "posteam_score": 7,
+      "defteam_score": 10,
+      "ydstogo": 8,
+      "is_goal_to_go": false,
+      "yardline_label": "GB 49",
+      "decision": "punt",
+      "recommendation": "go",
+      "wp_go": 0.4456,
+      "wp_punt": 0.4203,
+      "wp_fg": 0.371,
+      "wp_lost": 0.0252,
+      "is_converted": null,
+      "is_fg_made": null,
+      "play_description": "(12:28) 39-T.Doman punts 38 yards to GB 11, Center-69-R.Ferguson, fair catch by 13-C.Owen.",
+      "expected_go_rate": 0.0186,
+      "value_vs_typical": -0.0005,
+      "situation": "4th & 8 at GB 49",
+      "input": {
+        "season": 2026,
+        "qtr": 2,
+        "scoreDiff": -3,
+        "gameSeconds": 2548,
+        "halfSeconds": 748,
+        "ydstogo": 8,
+        "yardline100": 49,
+        "goalToGo": false,
+        "posTimeouts": 3,
+        "defTimeouts": 3,
+        "home": -1,
+        "spread": 2.5,
+        "receives2hKickoff": false,
+        "offEpa": 0.06848436813977248,
+        "defEpa": -0.08006697066080308,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2026_10_BUF_NYJ_244",
       "game_id": "2026_10_BUF_NYJ",
       "season": 2026,
@@ -272,54 +320,6 @@
         "receives2hKickoff": false,
         "offEpa": 0.1441908390091064,
         "defEpa": 0.076475781869984,
-        "indoors": false,
-        "turf": false,
-        "windMph": 8.0,
-        "tempF": 59.0
-      }
-    },
-    {
-      "play_uid": "2026_13_BUF_NE_2098",
-      "game_id": "2026_13_BUF_NE",
-      "season": 2026,
-      "week": 13,
-      "posteam": "BUF",
-      "defteam": "NE",
-      "qtr": 2,
-      "clock": "00:34",
-      "posteam_score": 7,
-      "defteam_score": 20,
-      "ydstogo": 4,
-      "is_goal_to_go": false,
-      "yardline_label": "NE 31",
-      "decision": "field_goal",
-      "recommendation": "go",
-      "wp_go": 0.299,
-      "wp_punt": 0.261,
-      "wp_fg": 0.2854,
-      "wp_lost": 0.0136,
-      "is_converted": null,
-      "is_fg_made": true,
-      "play_description": "(:34) 16-T.Bass 49 yard field goal is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",
-      "expected_go_rate": 0.1845,
-      "value_vs_typical": -0.0025,
-      "situation": "4th & 4 at NE 31",
-      "input": {
-        "season": 2026,
-        "qtr": 2,
-        "scoreDiff": -13,
-        "gameSeconds": 1834,
-        "halfSeconds": 34,
-        "ydstogo": 4,
-        "yardline100": 31,
-        "goalToGo": false,
-        "posTimeouts": 1,
-        "defTimeouts": 1,
-        "home": -1,
-        "spread": 8.5,
-        "receives2hKickoff": false,
-        "offEpa": 0.0755064936293769,
-        "defEpa": 0.06032635015750606,
         "indoors": false,
         "turf": false,
         "windMph": 8.0,

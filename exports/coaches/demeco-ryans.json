@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 522,
-    "go": 75,
-    "clear_spots": 110,
-    "clear_go": 35,
-    "agreed": 348,
-    "wins_lost": 2.5242,
-    "wins_lost_kicking": 2.2462
+    "decisions": 529,
+    "go": 77,
+    "clear_spots": 113,
+    "clear_go": 37,
+    "agreed": 352,
+    "wins_lost": 2.5932,
+    "wins_lost_kicking": 2.3153
   },
   "out_of_sample": {
-    "decisions": 522,
-    "go": 75,
-    "clear_spots": 110,
-    "clear_go": 35,
-    "agreed": 348,
-    "wins_lost": 2.5242,
-    "wins_lost_kicking": 2.2462
+    "decisions": 529,
+    "go": 77,
+    "clear_spots": 113,
+    "clear_go": 37,
+    "agreed": 352,
+    "wins_lost": 2.5932,
+    "wins_lost_kicking": 2.3153
   },
   "seasons": [
     {
@@ -79,55 +79,55 @@
       "teams": [
         "HOU"
       ],
-      "decisions": 80,
-      "go": 9,
-      "clear_spots": 22,
-      "clear_go": 6,
-      "agreed": 52,
-      "wins_lost": 0.5229,
-      "wins_lost_kicking": 0.5024
+      "decisions": 87,
+      "go": 11,
+      "clear_spots": 25,
+      "clear_go": 8,
+      "agreed": 56,
+      "wins_lost": 0.592,
+      "wins_lost_kicking": 0.5714
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 60,
-      "go_rate": 0.6667,
-      "model_go_rate": 0.9333,
-      "league_n": 1717,
+      "n": 61,
+      "go_rate": 0.6721,
+      "model_go_rate": 0.9344,
+      "league_n": 1736,
       "league_go_rate": 0.7333
     },
     {
       "bucket": "2-3",
-      "n": 71,
-      "go_rate": 0.2254,
-      "model_go_rate": 0.7042,
-      "league_n": 2222,
-      "league_go_rate": 0.3618
+      "n": 73,
+      "go_rate": 0.2192,
+      "model_go_rate": 0.6986,
+      "league_n": 2256,
+      "league_go_rate": 0.3639
     },
     {
       "bucket": "4-6",
       "n": 120,
       "go_rate": 0.075,
       "model_go_rate": 0.5,
-      "league_n": 3258,
-      "league_go_rate": 0.1611
+      "league_n": 3296,
+      "league_go_rate": 0.1602
     },
     {
       "bucket": "7-10",
-      "n": 135,
-      "go_rate": 0.0519,
-      "model_go_rate": 0.2593,
-      "league_n": 3702,
-      "league_go_rate": 0.0783
+      "n": 139,
+      "go_rate": 0.0576,
+      "model_go_rate": 0.2734,
+      "league_n": 3752,
+      "league_go_rate": 0.0789
     },
     {
       "bucket": "11+",
       "n": 136,
       "go_rate": 0.0221,
       "model_go_rate": 0.0662,
-      "league_n": 3671,
-      "league_go_rate": 0.0564
+      "league_n": 3719,
+      "league_go_rate": 0.0567
     }
   ],
   "worst": [
@@ -324,51 +324,51 @@
       }
     },
     {
-      "play_uid": "2023_05_HOU_ATL_298",
-      "game_id": "2023_05_HOU_ATL",
-      "season": 2023,
-      "week": 5,
+      "play_uid": "2026_14_HOU_WAS_3921",
+      "game_id": "2026_14_HOU_WAS",
+      "season": 2026,
+      "week": 14,
       "posteam": "HOU",
-      "defteam": "ATL",
-      "qtr": 1,
-      "clock": "10:42",
-      "posteam_score": 0,
-      "defteam_score": 0,
-      "ydstogo": 1,
+      "defteam": "WAS",
+      "qtr": 4,
+      "clock": "01:53",
+      "posteam_score": 19,
+      "defteam_score": 19,
+      "ydstogo": 8,
       "is_goal_to_go": false,
-      "yardline_label": "ATL 19",
-      "decision": "field_goal",
+      "yardline_label": "WAS 43",
+      "decision": "punt",
       "recommendation": "go",
-      "wp_go": 0.5367,
-      "wp_punt": 0.4354,
-      "wp_fg": 0.4831,
-      "wp_lost": 0.0536,
+      "wp_go": 0.5275,
+      "wp_punt": 0.4737,
+      "wp_fg": 0.4616,
+      "wp_lost": 0.0538,
       "is_converted": null,
-      "is_fg_made": true,
-      "play_description": "(10:42) 15-K.Fairbairn 38 yard field goal is GOOD, Center-46-J.Weeks, Holder-11-C.Johnston.",
-      "expected_go_rate": 0.795,
-      "value_vs_typical": -0.0426,
-      "situation": "4th & 1 at ATL 19",
+      "is_fg_made": null,
+      "play_description": "(1:53) 38-K.Kroeger punts 36 yards to WAS 7, Center-40-A.Brinkman, fair catch by 13-T.Burks.",
+      "expected_go_rate": 0.0271,
+      "value_vs_typical": -0.0015,
+      "situation": "4th & 8 at WAS 43",
       "input": {
-        "season": 2023,
-        "qtr": 1,
+        "season": 2026,
+        "qtr": 4,
         "scoreDiff": 0,
-        "gameSeconds": 3342,
-        "halfSeconds": 1542,
-        "ydstogo": 1,
-        "yardline100": 19,
+        "gameSeconds": 113,
+        "halfSeconds": 113,
+        "ydstogo": 8,
+        "yardline100": 43,
         "goalToGo": false,
         "posTimeouts": 3,
         "defTimeouts": 3,
         "home": -1,
-        "spread": -2.5,
-        "receives2hKickoff": true,
-        "offEpa": -0.08361087353206058,
-        "defEpa": -0.0331601069953885,
+        "spread": 3.0,
+        "receives2hKickoff": false,
+        "offEpa": 0.09619217627449982,
+        "defEpa": 0.022320633894797066,
         "indoors": false,
-        "turf": true,
-        "windMph": 0.0,
-        "tempF": 70.0
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
       }
     }
   ],

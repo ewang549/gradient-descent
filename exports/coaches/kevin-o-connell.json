@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 556,
-    "go": 105,
-    "clear_spots": 155,
-    "clear_go": 70,
-    "agreed": 369,
-    "wins_lost": 2.6052,
-    "wins_lost_kicking": 2.4961
+    "decisions": 563,
+    "go": 106,
+    "clear_spots": 157,
+    "clear_go": 71,
+    "agreed": 373,
+    "wins_lost": 2.6328,
+    "wins_lost_kicking": 2.5237
   },
   "out_of_sample": {
-    "decisions": 432,
-    "go": 82,
-    "clear_spots": 121,
-    "clear_go": 51,
-    "agreed": 286,
-    "wins_lost": 2.0747,
-    "wins_lost_kicking": 1.9964
+    "decisions": 439,
+    "go": 83,
+    "clear_spots": 123,
+    "clear_go": 52,
+    "agreed": 290,
+    "wins_lost": 2.1023,
+    "wins_lost_kicking": 2.024
   },
   "seasons": [
     {
@@ -94,13 +94,13 @@
       "teams": [
         "MIN"
       ],
-      "decisions": 87,
-      "go": 14,
-      "clear_spots": 24,
-      "clear_go": 9,
-      "agreed": 56,
-      "wins_lost": 0.4919,
-      "wins_lost_kicking": 0.4773
+      "decisions": 94,
+      "go": 15,
+      "clear_spots": 26,
+      "clear_go": 10,
+      "agreed": 60,
+      "wins_lost": 0.5195,
+      "wins_lost_kicking": 0.5049
     }
   ],
   "buckets": [
@@ -109,40 +109,40 @@
       "n": 68,
       "go_rate": 0.6029,
       "model_go_rate": 0.9412,
-      "league_n": 2195,
-      "league_go_rate": 0.7157
+      "league_n": 2214,
+      "league_go_rate": 0.7159
     },
     {
       "bucket": "2-3",
-      "n": 94,
-      "go_rate": 0.3085,
-      "model_go_rate": 0.7234,
-      "league_n": 2841,
-      "league_go_rate": 0.3474
+      "n": 96,
+      "go_rate": 0.3125,
+      "model_go_rate": 0.7292,
+      "league_n": 2875,
+      "league_go_rate": 0.3492
     },
     {
       "bucket": "4-6",
-      "n": 106,
-      "go_rate": 0.1604,
-      "model_go_rate": 0.5472,
-      "league_n": 4135,
-      "league_go_rate": 0.1553
+      "n": 107,
+      "go_rate": 0.1589,
+      "model_go_rate": 0.5514,
+      "league_n": 4173,
+      "league_go_rate": 0.1546
     },
     {
       "bucket": "7-10",
-      "n": 142,
-      "go_rate": 0.0704,
-      "model_go_rate": 0.3521,
-      "league_n": 4683,
-      "league_go_rate": 0.0788
+      "n": 144,
+      "go_rate": 0.0694,
+      "model_go_rate": 0.3542,
+      "league_n": 4733,
+      "league_go_rate": 0.0792
     },
     {
       "bucket": "11+",
-      "n": 146,
-      "go_rate": 0.0548,
-      "model_go_rate": 0.0753,
-      "league_n": 4641,
-      "league_go_rate": 0.056
+      "n": 148,
+      "go_rate": 0.0541,
+      "model_go_rate": 0.0743,
+      "league_n": 4689,
+      "league_go_rate": 0.0563
     }
   ],
   "worst": [
@@ -533,6 +533,54 @@
       }
     },
     {
+      "play_uid": "2026_14_MIN_NE_289",
+      "game_id": "2026_14_MIN_NE",
+      "season": 2026,
+      "week": 14,
+      "posteam": "MIN",
+      "defteam": "NE",
+      "qtr": 1,
+      "clock": "09:24",
+      "posteam_score": 0,
+      "defteam_score": 0,
+      "ydstogo": 2,
+      "is_goal_to_go": false,
+      "yardline_label": "NE 13",
+      "decision": "go",
+      "recommendation": "go",
+      "wp_go": 0.6792,
+      "wp_punt": 0.6081,
+      "wp_fg": 0.6361,
+      "wp_lost": 0.0,
+      "is_converted": false,
+      "is_fg_made": null,
+      "play_description": "(9:24) 8-K.Cousins pass incomplete short left to 33-A.Jones [93-L.Taylor].",
+      "expected_go_rate": 0.3425,
+      "value_vs_typical": 0.0283,
+      "situation": "4th & 2 at NE 13",
+      "input": {
+        "season": 2026,
+        "qtr": 1,
+        "scoreDiff": 0,
+        "gameSeconds": 3264,
+        "halfSeconds": 1464,
+        "ydstogo": 2,
+        "yardline100": 13,
+        "goalToGo": false,
+        "posTimeouts": 3,
+        "defTimeouts": 3,
+        "home": -1,
+        "spread": 4.5,
+        "receives2hKickoff": false,
+        "offEpa": -0.07866756071443173,
+        "defEpa": 0.05299402545364973,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2024_18_MIN_DET_2338",
       "game_id": "2024_18_MIN_DET",
       "season": 2024,
@@ -574,54 +622,6 @@
         "receives2hKickoff": false,
         "offEpa": 0.09457799749690897,
         "defEpa": 0.032261516199122965,
-        "indoors": true,
-        "turf": true,
-        "windMph": 0.0,
-        "tempF": 70.0
-      }
-    },
-    {
-      "play_uid": "2022_03_DET_MIN_3930",
-      "game_id": "2022_03_DET_MIN",
-      "season": 2022,
-      "week": 3,
-      "posteam": "MIN",
-      "defteam": "DET",
-      "qtr": 4,
-      "clock": "02:36",
-      "posteam_score": 21,
-      "defteam_score": 24,
-      "ydstogo": 8,
-      "is_goal_to_go": false,
-      "yardline_label": "MIN 47",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.3447,
-      "wp_punt": 0.239,
-      "wp_fg": 0.1603,
-      "wp_lost": 0.0,
-      "is_converted": false,
-      "is_fg_made": null,
-      "play_description": "(2:36) (Shotgun) 8-K.Cousins pass incomplete short right to 19-A.Thielen [53-C.Harris].",
-      "expected_go_rate": 0.792,
-      "value_vs_typical": 0.022,
-      "situation": "4th & 8 at MIN 47",
-      "input": {
-        "season": 2022,
-        "qtr": 4,
-        "scoreDiff": -3,
-        "gameSeconds": 156,
-        "halfSeconds": 156,
-        "ydstogo": 8,
-        "yardline100": 53,
-        "goalToGo": false,
-        "posTimeouts": 2,
-        "defTimeouts": 2,
-        "home": 1,
-        "spread": 6.5,
-        "receives2hKickoff": false,
-        "offEpa": -0.04465188121229359,
-        "defEpa": 0.12155979927219662,
         "indoors": true,
         "turf": true,
         "windMph": 0.0,

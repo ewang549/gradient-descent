@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T05:57:20+00:00",
+  "generated_at": "2026-12-22T19:19:13+00:00",
   "data_through": {
     "season": 2026,
-    "week": 14
+    "week": 15
   },
   "counts": {
     "2025": {
@@ -12,8 +12,8 @@
     },
     "2026": {
       "leaderboard_coaches": 32,
-      "worst_decision_weeks": 14,
-      "games": 208
+      "worst_decision_weeks": 15,
+      "games": 224
     }
   },
   "models": {

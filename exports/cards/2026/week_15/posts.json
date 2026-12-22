@@ -1,0 +1,14 @@
+{
+  "season": 2026,
+  "week": 15,
+  "posts": [
+    {
+      "card": "worst-call.png",
+      "text": "The costliest 4th-down call of Week 15: Sean Payton punted on 4th & 1 at DEN 22, down 6 to LV with 9:00 left.\n\nGoing for it: 27.5% win probability. What DEN did: 19.6%. That's 8.0 points given away."
+    },
+    {
+      "card": "leaderboard.png",
+      "text": "Wins given away on 4th down through Week 15: win probability lost vs the model's best call, summed over every graded call (1.00 = one win).\n\nFewest: Bowles (TB) 0.22, Canales (CAR) 0.24\nMost: Payton (DEN) 0.79, Steichen (IND) 0.65\n\nMin 30 calls."
+    }
+  ]
+}

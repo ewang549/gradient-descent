@@ -225,7 +225,7 @@
       "teams": [
         "NYJ"
       ],
-      "decisions": 235
+      "decisions": 242
     },
     {
       "slug": "adam-gase",
@@ -243,7 +243,7 @@
         "PHI",
         "KC"
       ],
-      "decisions": 2412
+      "decisions": 2420
     },
     {
       "slug": "anthony-lynn",
@@ -284,7 +284,7 @@
       "teams": [
         "CHI"
       ],
-      "decisions": 225
+      "decisions": 230
     },
     {
       "slug": "ben-mcadoo",
@@ -396,7 +396,7 @@
       "teams": [
         "DAL"
       ],
-      "decisions": 182
+      "decisions": 186
     },
     {
       "slug": "bruce-arians",
@@ -454,7 +454,7 @@
       "teams": [
         "DET"
       ],
-      "decisions": 671
+      "decisions": 679
     },
     {
       "slug": "dan-quinn",
@@ -463,7 +463,7 @@
         "ATL",
         "WAS"
       ],
-      "decisions": 925
+      "decisions": 931
     },
     {
       "slug": "darrell-bevell",
@@ -480,7 +480,7 @@
       "teams": [
         "CAR"
       ],
-      "decisions": 343
+      "decisions": 348
     },
     {
       "slug": "david-culley",
@@ -496,7 +496,7 @@
       "teams": [
         "HOU"
       ],
-      "decisions": 529
+      "decisions": 539
     },
     {
       "slug": "dennis-allen",
@@ -657,7 +657,7 @@
       "teams": [
         "MIA"
       ],
-      "decisions": 101
+      "decisions": 108
     },
     {
       "slug": "jeff-saturday",
@@ -681,7 +681,7 @@
       "teams": [
         "BAL"
       ],
-      "decisions": 86
+      "decisions": 96
     },
     {
       "slug": "jim-caldwell",
@@ -699,7 +699,7 @@
         "SF",
         "LAC"
       ],
-      "decisions": 897
+      "decisions": 907
     },
     {
       "slug": "jim-haslett",
@@ -748,7 +748,7 @@
       "teams": [
         "BUF"
       ],
-      "decisions": 74
+      "decisions": 79
     },
     {
       "slug": "joe-gibbs",
@@ -800,7 +800,7 @@
         "BAL",
         "NYG"
       ],
-      "decisions": 2318
+      "decisions": 2324
     },
     {
       "slug": "jon-gruden",
@@ -834,7 +834,7 @@
       "teams": [
         "NO"
       ],
-      "decisions": 221
+      "decisions": 229
     },
     {
       "slug": "ken-whisenhunt",
@@ -851,7 +851,7 @@
       "teams": [
         "MIN"
       ],
-      "decisions": 563
+      "decisions": 569
     },
     {
       "slug": "kevin-stefanski",
@@ -860,7 +860,7 @@
         "CLE",
         "ATL"
       ],
-      "decisions": 906
+      "decisions": 914
     },
     {
       "slug": "kliff-kingsbury",
@@ -876,7 +876,7 @@
       "teams": [
         "LV"
       ],
-      "decisions": 97
+      "decisions": 104
     },
     {
       "slug": "kyle-shanahan",
@@ -884,7 +884,7 @@
       "teams": [
         "SF"
       ],
-      "decisions": 1057
+      "decisions": 1063
     },
     {
       "slug": "lane-kiffin",
@@ -908,7 +908,7 @@
       "teams": [
         "JAX"
       ],
-      "decisions": 203
+      "decisions": 212
     },
     {
       "slug": "lovie-smith",
@@ -958,7 +958,7 @@
       "teams": [
         "GB"
       ],
-      "decisions": 851
+      "decisions": 858
     },
     {
       "slug": "matt-nagy",
@@ -998,7 +998,7 @@
       "teams": [
         "ARI"
       ],
-      "decisions": 96
+      "decisions": 104
     },
     {
       "slug": "mike-macdonald",
@@ -1006,7 +1006,7 @@
       "teams": [
         "SEA"
       ],
-      "decisions": 326
+      "decisions": 330
     },
     {
       "slug": "mike-mccarthy",
@@ -1016,7 +1016,7 @@
         "DAL",
         "PIT"
       ],
-      "decisions": 2190
+      "decisions": 2200
     },
     {
       "slug": "mike-mccoy",
@@ -1107,7 +1107,7 @@
         "TEN",
         "NE"
       ],
-      "decisions": 901
+      "decisions": 909
     },
     {
       "slug": "mike-zimmer",
@@ -1139,7 +1139,7 @@
       "teams": [
         "PHI"
       ],
-      "decisions": 731
+      "decisions": 736
     },
     {
       "slug": "norv-turner",
@@ -1217,7 +1217,7 @@
         "NYJ",
         "TEN"
       ],
-      "decisions": 627
+      "decisions": 635
     },
     {
       "slug": "rod-marinelli",
@@ -1268,7 +1268,7 @@
       "teams": [
         "LA"
       ],
-      "decisions": 1174
+      "decisions": 1177
     },
     {
       "slug": "sean-payton",
@@ -1277,7 +1277,7 @@
         "NO",
         "DEN"
       ],
-      "decisions": 2111
+      "decisions": 2116
     },
     {
       "slug": "shane-steichen",
@@ -1285,7 +1285,7 @@
       "teams": [
         "IND"
       ],
-      "decisions": 456
+      "decisions": 466
     },
     {
       "slug": "steve-spagnuolo",
@@ -1313,7 +1313,7 @@
         "NYJ",
         "TB"
       ],
-      "decisions": 1130
+      "decisions": 1135
     },
     {
       "slug": "todd-haley",
@@ -1329,7 +1329,7 @@
       "teams": [
         "CLE"
       ],
-      "decisions": 101
+      "decisions": 106
     },
     {
       "slug": "tom-cable",
@@ -1403,7 +1403,7 @@
       "teams": [
         "CIN"
       ],
-      "decisions": 901
+      "decisions": 908
     }
   ],
   "league": [
@@ -1609,13 +1609,13 @@
     },
     {
       "season": 2026,
-      "decisions": 2883,
-      "go": 582,
-      "clear_spots": 747,
-      "clear_go": 336,
-      "agreed": 1938,
-      "wins_lost": 12.5022,
-      "wins_lost_kicking": 11.7183
+      "decisions": 3103,
+      "go": 634,
+      "clear_spots": 824,
+      "clear_go": 374,
+      "agreed": 2080,
+      "wins_lost": 13.6146,
+      "wins_lost_kicking": 12.8003
     }
   ],
   "rows": [
@@ -1641,13 +1641,13 @@
       "teams": [
         "NYJ"
       ],
-      "decisions": 99,
-      "go": 14,
+      "decisions": 106,
+      "go": 16,
       "clear_spots": 28,
       "clear_go": 9,
-      "agreed": 62,
-      "wins_lost": 0.5521,
-      "wins_lost_kicking": 0.5221
+      "agreed": 65,
+      "wins_lost": 0.5572,
+      "wins_lost_kicking": 0.5246
     },
     {
       "slug": "aaron-kromer",
@@ -2046,13 +2046,13 @@
       "teams": [
         "KC"
       ],
-      "decisions": 81,
-      "go": 16,
-      "clear_spots": 20,
-      "clear_go": 10,
-      "agreed": 53,
-      "wins_lost": 0.3592,
-      "wins_lost_kicking": 0.3384
+      "decisions": 89,
+      "go": 19,
+      "clear_spots": 24,
+      "clear_go": 13,
+      "agreed": 60,
+      "wins_lost": 0.3768,
+      "wins_lost_kicking": 0.356
     },
     {
       "slug": "anthony-lynn",
@@ -2241,13 +2241,13 @@
       "teams": [
         "CHI"
       ],
-      "decisions": 90,
-      "go": 24,
-      "clear_spots": 22,
-      "clear_go": 15,
-      "agreed": 67,
-      "wins_lost": 0.2339,
-      "wins_lost_kicking": 0.1997
+      "decisions": 95,
+      "go": 25,
+      "clear_spots": 23,
+      "clear_go": 16,
+      "agreed": 70,
+      "wins_lost": 0.2507,
+      "wins_lost_kicking": 0.2031
     },
     {
       "slug": "ben-mcadoo",
@@ -3021,13 +3021,13 @@
       "teams": [
         "DAL"
       ],
-      "decisions": 76,
-      "go": 22,
-      "clear_spots": 28,
-      "clear_go": 16,
-      "agreed": 52,
-      "wins_lost": 0.4455,
-      "wins_lost_kicking": 0.3847
+      "decisions": 80,
+      "go": 23,
+      "clear_spots": 29,
+      "clear_go": 17,
+      "agreed": 55,
+      "wins_lost": 0.4463,
+      "wins_lost_kicking": 0.3855
     },
     {
       "slug": "bruce-arians",
@@ -3456,13 +3456,13 @@
       "teams": [
         "DET"
       ],
-      "decisions": 86,
+      "decisions": 94,
       "go": 22,
-      "clear_spots": 22,
+      "clear_spots": 24,
       "clear_go": 14,
-      "agreed": 61,
-      "wins_lost": 0.293,
-      "wins_lost_kicking": 0.227
+      "agreed": 66,
+      "wins_lost": 0.3479,
+      "wins_lost_kicking": 0.282
     },
     {
       "slug": "dan-quinn",
@@ -3591,13 +3591,13 @@
       "teams": [
         "WAS"
       ],
-      "decisions": 98,
-      "go": 16,
-      "clear_spots": 33,
-      "clear_go": 11,
-      "agreed": 64,
-      "wins_lost": 0.5796,
-      "wins_lost_kicking": 0.5572
+      "decisions": 104,
+      "go": 17,
+      "clear_spots": 35,
+      "clear_go": 12,
+      "agreed": 68,
+      "wins_lost": 0.5911,
+      "wins_lost_kicking": 0.5687
     },
     {
       "slug": "darrell-bevell",
@@ -3666,11 +3666,11 @@
       "teams": [
         "CAR"
       ],
-      "decisions": 96,
-      "go": 25,
-      "clear_spots": 21,
-      "clear_go": 14,
-      "agreed": 74,
+      "decisions": 101,
+      "go": 27,
+      "clear_spots": 22,
+      "clear_go": 15,
+      "agreed": 79,
       "wins_lost": 0.2379,
       "wins_lost_kicking": 0.1951
     },
@@ -3741,13 +3741,13 @@
       "teams": [
         "HOU"
       ],
-      "decisions": 87,
-      "go": 11,
-      "clear_spots": 25,
-      "clear_go": 8,
-      "agreed": 56,
-      "wins_lost": 0.592,
-      "wins_lost_kicking": 0.5714
+      "decisions": 97,
+      "go": 14,
+      "clear_spots": 30,
+      "clear_go": 11,
+      "agreed": 62,
+      "wins_lost": 0.6391,
+      "wins_lost_kicking": 0.6185
     },
     {
       "slug": "dennis-allen",
@@ -5316,13 +5316,13 @@
       "teams": [
         "MIA"
       ],
-      "decisions": 101,
-      "go": 26,
-      "clear_spots": 19,
+      "decisions": 108,
+      "go": 27,
+      "clear_spots": 22,
       "clear_go": 9,
-      "agreed": 64,
-      "wins_lost": 0.2566,
-      "wins_lost_kicking": 0.2555
+      "agreed": 67,
+      "wins_lost": 0.3204,
+      "wins_lost_kicking": 0.3194
     },
     {
       "slug": "jeff-saturday",
@@ -5361,13 +5361,13 @@
       "teams": [
         "BAL"
       ],
-      "decisions": 86,
-      "go": 14,
-      "clear_spots": 30,
-      "clear_go": 10,
-      "agreed": 51,
-      "wins_lost": 0.6135,
-      "wins_lost_kicking": 0.6134
+      "decisions": 96,
+      "go": 15,
+      "clear_spots": 32,
+      "clear_go": 11,
+      "agreed": 59,
+      "wins_lost": 0.6444,
+      "wins_lost_kicking": 0.6442
     },
     {
       "slug": "jim-caldwell",
@@ -5571,13 +5571,13 @@
       "teams": [
         "LAC"
       ],
-      "decisions": 95,
-      "go": 23,
-      "clear_spots": 19,
+      "decisions": 105,
+      "go": 28,
+      "clear_spots": 20,
       "clear_go": 7,
-      "agreed": 66,
-      "wins_lost": 0.348,
-      "wins_lost_kicking": 0.3337
+      "agreed": 70,
+      "wins_lost": 0.371,
+      "wins_lost_kicking": 0.3559
     },
     {
       "slug": "jim-haslett",
@@ -5766,13 +5766,13 @@
       "teams": [
         "BUF"
       ],
-      "decisions": 74,
-      "go": 19,
-      "clear_spots": 24,
-      "clear_go": 15,
-      "agreed": 56,
-      "wins_lost": 0.2287,
-      "wins_lost_kicking": 0.2211
+      "decisions": 79,
+      "go": 20,
+      "clear_spots": 26,
+      "clear_go": 16,
+      "agreed": 59,
+      "wins_lost": 0.2416,
+      "wins_lost_kicking": 0.234
     },
     {
       "slug": "joe-gibbs",
@@ -6381,13 +6381,13 @@
       "teams": [
         "NYG"
       ],
-      "decisions": 95,
-      "go": 17,
-      "clear_spots": 28,
-      "clear_go": 12,
-      "agreed": 65,
-      "wins_lost": 0.5015,
-      "wins_lost_kicking": 0.4873
+      "decisions": 101,
+      "go": 19,
+      "clear_spots": 30,
+      "clear_go": 14,
+      "agreed": 70,
+      "wins_lost": 0.51,
+      "wins_lost_kicking": 0.4958
     },
     {
       "slug": "jon-gruden",
@@ -6621,13 +6621,13 @@
       "teams": [
         "NO"
       ],
-      "decisions": 92,
-      "go": 25,
-      "clear_spots": 31,
-      "clear_go": 18,
-      "agreed": 67,
-      "wins_lost": 0.302,
-      "wins_lost_kicking": 0.2934
+      "decisions": 100,
+      "go": 26,
+      "clear_spots": 33,
+      "clear_go": 19,
+      "agreed": 73,
+      "wins_lost": 0.3137,
+      "wins_lost_kicking": 0.3052
     },
     {
       "slug": "ken-whisenhunt",
@@ -6816,11 +6816,11 @@
       "teams": [
         "MIN"
       ],
-      "decisions": 94,
-      "go": 15,
-      "clear_spots": 26,
-      "clear_go": 10,
-      "agreed": 60,
+      "decisions": 100,
+      "go": 16,
+      "clear_spots": 27,
+      "clear_go": 11,
+      "agreed": 66,
       "wins_lost": 0.5195,
       "wins_lost_kicking": 0.5049
     },
@@ -6921,12 +6921,12 @@
       "teams": [
         "ATL"
       ],
-      "decisions": 100,
-      "go": 25,
-      "clear_spots": 20,
-      "clear_go": 12,
-      "agreed": 68,
-      "wins_lost": 0.291,
+      "decisions": 108,
+      "go": 30,
+      "clear_spots": 23,
+      "clear_go": 15,
+      "agreed": 75,
+      "wins_lost": 0.3047,
       "wins_lost_kicking": 0.2238
     },
     {
@@ -6996,13 +6996,13 @@
       "teams": [
         "LV"
       ],
-      "decisions": 97,
+      "decisions": 104,
       "go": 23,
-      "clear_spots": 22,
+      "clear_spots": 24,
       "clear_go": 12,
-      "agreed": 70,
-      "wins_lost": 0.3158,
-      "wins_lost_kicking": 0.3138
+      "agreed": 74,
+      "wins_lost": 0.3532,
+      "wins_lost_kicking": 0.3513
     },
     {
       "slug": "kyle-shanahan",
@@ -7146,13 +7146,13 @@
       "teams": [
         "SF"
       ],
-      "decisions": 63,
+      "decisions": 69,
       "go": 11,
       "clear_spots": 14,
       "clear_go": 6,
-      "agreed": 39,
-      "wins_lost": 0.3146,
-      "wins_lost_kicking": 0.2579
+      "agreed": 42,
+      "wins_lost": 0.3222,
+      "wins_lost_kicking": 0.2655
     },
     {
       "slug": "lane-kiffin",
@@ -7266,13 +7266,13 @@
       "teams": [
         "JAX"
       ],
-      "decisions": 83,
+      "decisions": 92,
       "go": 15,
-      "clear_spots": 19,
+      "clear_spots": 21,
       "clear_go": 6,
-      "agreed": 51,
-      "wins_lost": 0.4316,
-      "wins_lost_kicking": 0.412
+      "agreed": 58,
+      "wins_lost": 0.4727,
+      "wins_lost_kicking": 0.4531
     },
     {
       "slug": "lovie-smith",
@@ -7821,13 +7821,13 @@
       "teams": [
         "GB"
       ],
-      "decisions": 97,
-      "go": 20,
-      "clear_spots": 19,
-      "clear_go": 12,
-      "agreed": 71,
-      "wins_lost": 0.3042,
-      "wins_lost_kicking": 0.2606
+      "decisions": 104,
+      "go": 22,
+      "clear_spots": 21,
+      "clear_go": 14,
+      "agreed": 76,
+      "wins_lost": 0.3102,
+      "wins_lost_kicking": 0.2667
     },
     {
       "slug": "matt-nagy",
@@ -8046,13 +8046,13 @@
       "teams": [
         "ARI"
       ],
-      "decisions": 96,
-      "go": 19,
-      "clear_spots": 22,
-      "clear_go": 7,
-      "agreed": 55,
-      "wins_lost": 0.3967,
-      "wins_lost_kicking": 0.3835
+      "decisions": 104,
+      "go": 23,
+      "clear_spots": 27,
+      "clear_go": 9,
+      "agreed": 59,
+      "wins_lost": 0.4441,
+      "wins_lost_kicking": 0.4308
     },
     {
       "slug": "mike-macdonald",
@@ -8091,13 +8091,13 @@
       "teams": [
         "SEA"
       ],
-      "decisions": 85,
+      "decisions": 89,
       "go": 14,
-      "clear_spots": 20,
+      "clear_spots": 22,
       "clear_go": 6,
-      "agreed": 53,
-      "wins_lost": 0.4265,
-      "wins_lost_kicking": 0.4264
+      "agreed": 55,
+      "wins_lost": 0.4633,
+      "wins_lost_kicking": 0.4632
     },
     {
       "slug": "mike-mccarthy",
@@ -8376,13 +8376,13 @@
       "teams": [
         "PIT"
       ],
-      "decisions": 99,
-      "go": 16,
-      "clear_spots": 22,
-      "clear_go": 8,
-      "agreed": 68,
-      "wins_lost": 0.3742,
-      "wins_lost_kicking": 0.322
+      "decisions": 109,
+      "go": 17,
+      "clear_spots": 24,
+      "clear_go": 9,
+      "agreed": 74,
+      "wins_lost": 0.4286,
+      "wins_lost_kicking": 0.3764
     },
     {
       "slug": "mike-mccoy",
@@ -9321,13 +9321,13 @@
       "teams": [
         "NE"
       ],
-      "decisions": 87,
-      "go": 15,
-      "clear_spots": 18,
-      "clear_go": 8,
-      "agreed": 61,
-      "wins_lost": 0.368,
-      "wins_lost_kicking": 0.3241
+      "decisions": 95,
+      "go": 18,
+      "clear_spots": 23,
+      "clear_go": 11,
+      "agreed": 67,
+      "wins_lost": 0.3973,
+      "wins_lost_kicking": 0.3534
     },
     {
       "slug": "mike-zimmer",
@@ -9561,13 +9561,13 @@
       "teams": [
         "PHI"
       ],
-      "decisions": 98,
-      "go": 20,
-      "clear_spots": 21,
-      "clear_go": 13,
-      "agreed": 75,
-      "wins_lost": 0.258,
-      "wins_lost_kicking": 0.2545
+      "decisions": 103,
+      "go": 23,
+      "clear_spots": 25,
+      "clear_go": 16,
+      "agreed": 79,
+      "wins_lost": 0.2994,
+      "wins_lost_kicking": 0.2959
     },
     {
       "slug": "norv-turner",
@@ -10281,13 +10281,13 @@
       "teams": [
         "TEN"
       ],
-      "decisions": 88,
+      "decisions": 96,
       "go": 21,
-      "clear_spots": 19,
+      "clear_spots": 21,
       "clear_go": 8,
-      "agreed": 57,
-      "wins_lost": 0.3178,
-      "wins_lost_kicking": 0.3119
+      "agreed": 61,
+      "wins_lost": 0.3598,
+      "wins_lost_kicking": 0.3539
     },
     {
       "slug": "rod-marinelli",
@@ -10941,13 +10941,13 @@
       "teams": [
         "LA"
       ],
-      "decisions": 80,
-      "go": 16,
-      "clear_spots": 27,
-      "clear_go": 14,
-      "agreed": 54,
-      "wins_lost": 0.3817,
-      "wins_lost_kicking": 0.3668
+      "decisions": 83,
+      "go": 17,
+      "clear_spots": 29,
+      "clear_go": 15,
+      "agreed": 56,
+      "wins_lost": 0.398,
+      "wins_lost_kicking": 0.383
     },
     {
       "slug": "sean-payton",
@@ -11226,13 +11226,13 @@
       "teams": [
         "DEN"
       ],
-      "decisions": 98,
-      "go": 11,
-      "clear_spots": 31,
-      "clear_go": 7,
-      "agreed": 60,
-      "wins_lost": 0.6124,
-      "wins_lost_kicking": 0.6091
+      "decisions": 103,
+      "go": 13,
+      "clear_spots": 36,
+      "clear_go": 9,
+      "agreed": 62,
+      "wins_lost": 0.7897,
+      "wins_lost_kicking": 0.7864
     },
     {
       "slug": "shane-steichen",
@@ -11286,13 +11286,13 @@
       "teams": [
         "IND"
       ],
-      "decisions": 99,
-      "go": 24,
-      "clear_spots": 27,
-      "clear_go": 10,
-      "agreed": 61,
-      "wins_lost": 0.5453,
-      "wins_lost_kicking": 0.4888
+      "decisions": 109,
+      "go": 26,
+      "clear_spots": 31,
+      "clear_go": 12,
+      "agreed": 66,
+      "wins_lost": 0.6546,
+      "wins_lost_kicking": 0.5982
     },
     {
       "slug": "steve-spagnuolo",
@@ -11526,13 +11526,13 @@
       "teams": [
         "TB"
       ],
-      "decisions": 93,
-      "go": 18,
-      "clear_spots": 20,
-      "clear_go": 11,
-      "agreed": 69,
-      "wins_lost": 0.2013,
-      "wins_lost_kicking": 0.1836
+      "decisions": 98,
+      "go": 19,
+      "clear_spots": 22,
+      "clear_go": 12,
+      "agreed": 72,
+      "wins_lost": 0.224,
+      "wins_lost_kicking": 0.2063
     },
     {
       "slug": "todd-haley",
@@ -11586,13 +11586,13 @@
       "teams": [
         "CLE"
       ],
-      "decisions": 101,
-      "go": 15,
-      "clear_spots": 28,
-      "clear_go": 10,
-      "agreed": 69,
-      "wins_lost": 0.4682,
-      "wins_lost_kicking": 0.4651
+      "decisions": 106,
+      "go": 16,
+      "clear_spots": 31,
+      "clear_go": 11,
+      "agreed": 72,
+      "wins_lost": 0.5032,
+      "wins_lost_kicking": 0.5001
     },
     {
       "slug": "tom-cable",
@@ -12186,13 +12186,13 @@
       "teams": [
         "CIN"
       ],
-      "decisions": 69,
-      "go": 10,
-      "clear_spots": 22,
-      "clear_go": 8,
-      "agreed": 39,
-      "wins_lost": 0.432,
-      "wins_lost_kicking": 0.4098
+      "decisions": 76,
+      "go": 12,
+      "clear_spots": 25,
+      "clear_go": 9,
+      "agreed": 43,
+      "wins_lost": 0.5219,
+      "wins_lost_kicking": 0.4997
     }
   ]
 }

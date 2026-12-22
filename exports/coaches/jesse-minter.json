@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 86,
-    "go": 14,
-    "clear_spots": 30,
-    "clear_go": 10,
-    "agreed": 51,
-    "wins_lost": 0.6135,
-    "wins_lost_kicking": 0.6134
+    "decisions": 96,
+    "go": 15,
+    "clear_spots": 32,
+    "clear_go": 11,
+    "agreed": 59,
+    "wins_lost": 0.6444,
+    "wins_lost_kicking": 0.6442
   },
   "out_of_sample": {
-    "decisions": 86,
-    "go": 14,
-    "clear_spots": 30,
-    "clear_go": 10,
-    "agreed": 51,
-    "wins_lost": 0.6135,
-    "wins_lost_kicking": 0.6134
+    "decisions": 96,
+    "go": 15,
+    "clear_spots": 32,
+    "clear_go": 11,
+    "agreed": 59,
+    "wins_lost": 0.6444,
+    "wins_lost_kicking": 0.6442
   },
   "seasons": [
     {
@@ -34,55 +34,55 @@
       "teams": [
         "BAL"
       ],
-      "decisions": 86,
-      "go": 14,
-      "clear_spots": 30,
-      "clear_go": 10,
-      "agreed": 51,
-      "wins_lost": 0.6135,
-      "wins_lost_kicking": 0.6134
+      "decisions": 96,
+      "go": 15,
+      "clear_spots": 32,
+      "clear_go": 11,
+      "agreed": 59,
+      "wins_lost": 0.6444,
+      "wins_lost_kicking": 0.6442
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 12,
-      "go_rate": 0.75,
-      "model_go_rate": 0.9167,
-      "league_n": 335,
-      "league_go_rate": 0.7463
+      "n": 14,
+      "go_rate": 0.6429,
+      "model_go_rate": 0.9286,
+      "league_n": 366,
+      "league_go_rate": 0.7404
     },
     {
       "bucket": "2-3",
-      "n": 11,
-      "go_rate": 0.3636,
-      "model_go_rate": 0.8182,
-      "league_n": 438,
-      "league_go_rate": 0.3516
+      "n": 13,
+      "go_rate": 0.3846,
+      "model_go_rate": 0.7692,
+      "league_n": 479,
+      "league_go_rate": 0.3549
     },
     {
       "bucket": "4-6",
-      "n": 22,
-      "go_rate": 0.0455,
-      "model_go_rate": 0.5909,
-      "league_n": 647,
-      "league_go_rate": 0.1236
+      "n": 23,
+      "go_rate": 0.0435,
+      "model_go_rate": 0.5652,
+      "league_n": 701,
+      "league_go_rate": 0.1284
     },
     {
       "bucket": "7-10",
       "n": 22,
       "go_rate": 0.0,
       "model_go_rate": 0.5455,
-      "league_n": 738,
-      "league_go_rate": 0.0718
+      "league_n": 781,
+      "league_go_rate": 0.073
     },
     {
       "bucket": "11+",
-      "n": 19,
+      "n": 24,
       "go_rate": 0.0,
-      "model_go_rate": 0.1053,
-      "league_n": 725,
-      "league_go_rate": 0.0621
+      "model_go_rate": 0.0833,
+      "league_n": 776,
+      "league_go_rate": 0.0593
     }
   ],
   "worst": [
@@ -521,51 +521,51 @@
       }
     },
     {
-      "play_uid": "2026_03_BAL_DAL_511",
-      "game_id": "2026_03_BAL_DAL",
+      "play_uid": "2026_15_BAL_PIT_4012",
+      "game_id": "2026_15_BAL_PIT",
       "season": 2026,
-      "week": 3,
+      "week": 15,
       "posteam": "BAL",
-      "defteam": "DAL",
-      "qtr": 1,
-      "clock": "06:12",
-      "posteam_score": 0,
-      "defteam_score": 3,
-      "ydstogo": 1,
+      "defteam": "PIT",
+      "qtr": 4,
+      "clock": "01:26",
+      "posteam_score": 10,
+      "defteam_score": 13,
+      "ydstogo": 2,
       "is_goal_to_go": false,
-      "yardline_label": "BAL 30",
+      "yardline_label": "BAL 49",
       "decision": "go",
       "recommendation": "go",
-      "wp_go": 0.4615,
-      "wp_punt": 0.4366,
-      "wp_fg": 0.3363,
+      "wp_go": 0.2333,
+      "wp_punt": 0.0,
+      "wp_fg": 0.0,
       "wp_lost": 0.0,
-      "is_converted": false,
+      "is_converted": true,
       "is_fg_made": null,
-      "play_description": "(6:12) 22-D.Henry up the middle to BAL 30 for no gain (13-C.Downs).",
-      "expected_go_rate": 0.2688,
-      "value_vs_typical": 0.0182,
-      "situation": "4th & 1 at BAL 30",
+      "play_description": "(1:26) (Shotgun) 11-J.Brissett pass deep right to 6-J.Lane to PIT 28 for 23 yards (28-R.Spears-Jennings).",
+      "expected_go_rate": 0.9079,
+      "value_vs_typical": 0.0215,
+      "situation": "4th & 2 at BAL 49",
       "input": {
         "season": 2026,
-        "qtr": 1,
+        "qtr": 4,
         "scoreDiff": -3,
-        "gameSeconds": 3072,
-        "halfSeconds": 1272,
-        "ydstogo": 1,
-        "yardline100": 70,
+        "gameSeconds": 86,
+        "halfSeconds": 86,
+        "ydstogo": 2,
+        "yardline100": 51,
         "goalToGo": false,
-        "posTimeouts": 3,
+        "posTimeouts": 0,
         "defTimeouts": 3,
-        "home": 0,
-        "spread": 3.0,
+        "home": -1,
+        "spread": -2.5,
         "receives2hKickoff": false,
-        "offEpa": 0.09768052156252242,
-        "defEpa": 0.2212028161175906,
+        "offEpa": -0.0943713260733304,
+        "defEpa": -0.07328631194188977,
         "indoors": false,
         "turf": false,
-        "windMph": 0.0,
-        "tempF": 70.0
+        "windMph": 8.0,
+        "tempF": 59.0
       }
     }
   ]

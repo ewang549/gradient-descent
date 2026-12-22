@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 97,
+    "decisions": 104,
     "go": 23,
-    "clear_spots": 22,
+    "clear_spots": 24,
     "clear_go": 12,
-    "agreed": 70,
-    "wins_lost": 0.3158,
-    "wins_lost_kicking": 0.3138
+    "agreed": 74,
+    "wins_lost": 0.3532,
+    "wins_lost_kicking": 0.3513
   },
   "out_of_sample": {
-    "decisions": 97,
+    "decisions": 104,
     "go": 23,
-    "clear_spots": 22,
+    "clear_spots": 24,
     "clear_go": 12,
-    "agreed": 70,
-    "wins_lost": 0.3158,
-    "wins_lost_kicking": 0.3138
+    "agreed": 74,
+    "wins_lost": 0.3532,
+    "wins_lost_kicking": 0.3513
   },
   "seasons": [
     {
@@ -34,13 +34,13 @@
       "teams": [
         "LV"
       ],
-      "decisions": 97,
+      "decisions": 104,
       "go": 23,
-      "clear_spots": 22,
+      "clear_spots": 24,
       "clear_go": 12,
-      "agreed": 70,
-      "wins_lost": 0.3158,
-      "wins_lost_kicking": 0.3138
+      "agreed": 74,
+      "wins_lost": 0.3532,
+      "wins_lost_kicking": 0.3513
     }
   ],
   "buckets": [
@@ -49,40 +49,40 @@
       "n": 9,
       "go_rate": null,
       "model_go_rate": null,
-      "league_n": 335,
-      "league_go_rate": 0.7463
+      "league_n": 366,
+      "league_go_rate": 0.7404
     },
     {
       "bucket": "2-3",
-      "n": 16,
-      "go_rate": 0.4375,
-      "model_go_rate": 0.625,
-      "league_n": 438,
-      "league_go_rate": 0.3516
+      "n": 18,
+      "go_rate": 0.3889,
+      "model_go_rate": 0.6667,
+      "league_n": 479,
+      "league_go_rate": 0.3549
     },
     {
       "bucket": "4-6",
-      "n": 17,
-      "go_rate": 0.1765,
-      "model_go_rate": 0.6471,
-      "league_n": 647,
-      "league_go_rate": 0.1236
+      "n": 19,
+      "go_rate": 0.1579,
+      "model_go_rate": 0.6316,
+      "league_n": 701,
+      "league_go_rate": 0.1284
     },
     {
       "bucket": "7-10",
-      "n": 26,
-      "go_rate": 0.0769,
-      "model_go_rate": 0.4231,
-      "league_n": 738,
-      "league_go_rate": 0.0718
+      "n": 27,
+      "go_rate": 0.0741,
+      "model_go_rate": 0.4074,
+      "league_n": 781,
+      "league_go_rate": 0.073
     },
     {
       "bucket": "11+",
-      "n": 29,
-      "go_rate": 0.1379,
-      "model_go_rate": 0.1034,
-      "league_n": 725,
-      "league_go_rate": 0.0621
+      "n": 31,
+      "go_rate": 0.129,
+      "model_go_rate": 0.0968,
+      "league_n": 776,
+      "league_go_rate": 0.0593
     }
   ],
   "worst": [
@@ -231,6 +231,54 @@
       }
     },
     {
+      "play_uid": "2026_15_DEN_LV_3923",
+      "game_id": "2026_15_DEN_LV",
+      "season": 2026,
+      "week": 15,
+      "posteam": "LV",
+      "defteam": "DEN",
+      "qtr": 4,
+      "clock": "03:38",
+      "posteam_score": 30,
+      "defteam_score": 24,
+      "ydstogo": 2,
+      "is_goal_to_go": false,
+      "yardline_label": "LV 39",
+      "decision": "punt",
+      "recommendation": "go",
+      "wp_go": 0.8171,
+      "wp_punt": 0.7984,
+      "wp_fg": 0.6514,
+      "wp_lost": 0.0187,
+      "is_converted": null,
+      "is_fg_made": null,
+      "play_description": "(3:38) 6-A.Cole punts 49 yards to DEN 12, Center-47-A.Ward. 19-M.Mims to DEN 14 for 2 yards (55-C.Lindenberg).",
+      "expected_go_rate": 0.0511,
+      "value_vs_typical": -0.001,
+      "situation": "4th & 2 at LV 39",
+      "input": {
+        "season": 2026,
+        "qtr": 4,
+        "scoreDiff": 6,
+        "gameSeconds": 218,
+        "halfSeconds": 218,
+        "ydstogo": 2,
+        "yardline100": 61,
+        "goalToGo": false,
+        "posTimeouts": 2,
+        "defTimeouts": 2,
+        "home": 1,
+        "spread": -6.5,
+        "receives2hKickoff": false,
+        "offEpa": -0.04112851921257104,
+        "defEpa": -0.029024729320256876,
+        "indoors": true,
+        "turf": false,
+        "windMph": 0.0,
+        "tempF": 70.0
+      }
+    },
+    {
       "play_uid": "2026_07_LA_LV_913",
       "game_id": "2026_07_LA_LV",
       "season": 2026,
@@ -272,54 +320,6 @@
         "receives2hKickoff": false,
         "offEpa": -0.05118946475955772,
         "defEpa": -0.0058186103764138394,
-        "indoors": true,
-        "turf": false,
-        "windMph": 0.0,
-        "tempF": 70.0
-      }
-    },
-    {
-      "play_uid": "2026_14_LAC_LV_1220",
-      "game_id": "2026_14_LAC_LV",
-      "season": 2026,
-      "week": 14,
-      "posteam": "LV",
-      "defteam": "LAC",
-      "qtr": 2,
-      "clock": "13:11",
-      "posteam_score": 3,
-      "defteam_score": 14,
-      "ydstogo": 9,
-      "is_goal_to_go": false,
-      "yardline_label": "LAC 18",
-      "decision": "field_goal",
-      "recommendation": "go",
-      "wp_go": 0.3072,
-      "wp_punt": 0.2545,
-      "wp_fg": 0.2892,
-      "wp_lost": 0.018,
-      "is_converted": null,
-      "is_fg_made": true,
-      "play_description": "(13:11) 14-M.Gay 37 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",
-      "expected_go_rate": 0.0076,
-      "value_vs_typical": -0.0001,
-      "situation": "4th & 9 at LAC 18",
-      "input": {
-        "season": 2026,
-        "qtr": 2,
-        "scoreDiff": -11,
-        "gameSeconds": 2591,
-        "halfSeconds": 791,
-        "ydstogo": 9,
-        "yardline100": 18,
-        "goalToGo": false,
-        "posTimeouts": 3,
-        "defTimeouts": 3,
-        "home": 1,
-        "spread": 3.0,
-        "receives2hKickoff": true,
-        "offEpa": -0.03815662174060575,
-        "defEpa": 0.06895325354142909,
         "indoors": true,
         "turf": false,
         "windMph": 0.0,

@@ -3490,6 +3490,262 @@
         "home": 0.0032,
         "away": 0.0
       }
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-17",
+      "home": "LAC",
+      "away": "SF",
+      "home_score": 21,
+      "away_score": 31,
+      "overtime": false,
+      "graded": 16,
+      "wp_lost": {
+        "home": 0.023,
+        "away": 0.0077
+      }
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-19",
+      "home": "BUF",
+      "away": "CHI",
+      "home_score": 34,
+      "away_score": 28,
+      "overtime": false,
+      "graded": 10,
+      "wp_lost": {
+        "home": 0.0129,
+        "away": 0.0168
+      }
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-19",
+      "home": "PHI",
+      "away": "SEA",
+      "home_score": 17,
+      "away_score": 25,
+      "overtime": false,
+      "graded": 9,
+      "wp_lost": {
+        "home": 0.0414,
+        "away": 0.0368
+      }
+    },
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "WAS",
+      "away": "ATL",
+      "home_score": 21,
+      "away_score": 22,
+      "overtime": false,
+      "graded": 14,
+      "wp_lost": {
+        "home": 0.0115,
+        "away": 0.0137
+      }
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "PIT",
+      "away": "BAL",
+      "home_score": 13,
+      "away_score": 13,
+      "overtime": true,
+      "graded": 20,
+      "wp_lost": {
+        "home": 0.0543,
+        "away": 0.0308
+      }
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "CAR",
+      "away": "CIN",
+      "home_score": 45,
+      "away_score": 20,
+      "overtime": false,
+      "graded": 12,
+      "wp_lost": {
+        "home": 0.0,
+        "away": 0.0899
+      }
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "NYG",
+      "away": "CLE",
+      "home_score": 21,
+      "away_score": 13,
+      "overtime": false,
+      "graded": 11,
+      "wp_lost": {
+        "home": 0.0085,
+        "away": 0.035
+      }
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "LA",
+      "away": "DAL",
+      "home_score": 30,
+      "away_score": 23,
+      "overtime": false,
+      "graded": 7,
+      "wp_lost": {
+        "home": 0.0163,
+        "away": 0.0008
+      }
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "LV",
+      "away": "DEN",
+      "home_score": 30,
+      "away_score": 31,
+      "overtime": false,
+      "graded": 12,
+      "wp_lost": {
+        "home": 0.0375,
+        "away": 0.1773
+      }
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "MIN",
+      "away": "DET",
+      "home_score": 24,
+      "away_score": 27,
+      "overtime": false,
+      "graded": 14,
+      "wp_lost": {
+        "home": 0.0,
+        "away": 0.0549
+      }
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "TEN",
+      "away": "IND",
+      "home_score": 20,
+      "away_score": 14,
+      "overtime": false,
+      "graded": 18,
+      "wp_lost": {
+        "home": 0.042,
+        "away": 0.1095
+      }
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "HOU",
+      "away": "JAX",
+      "home_score": 10,
+      "away_score": 16,
+      "overtime": false,
+      "graded": 19,
+      "wp_lost": {
+        "home": 0.0471,
+        "away": 0.0411
+      }
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "GB",
+      "away": "MIA",
+      "home_score": 28,
+      "away_score": 7,
+      "overtime": false,
+      "graded": 14,
+      "wp_lost": {
+        "home": 0.0061,
+        "away": 0.0638
+      }
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "TB",
+      "away": "NO",
+      "home_score": 20,
+      "away_score": 32,
+      "overtime": false,
+      "graded": 13,
+      "wp_lost": {
+        "home": 0.0227,
+        "away": 0.0118
+      }
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-20",
+      "home": "ARI",
+      "away": "NYJ",
+      "home_score": 14,
+      "away_score": 35,
+      "overtime": false,
+      "graded": 15,
+      "wp_lost": {
+        "home": 0.0473,
+        "away": 0.0051
+      }
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "week": 15,
+      "game_type": "REG",
+      "date": "2026-12-21",
+      "home": "KC",
+      "away": "NE",
+      "home_score": 20,
+      "away_score": 23,
+      "overtime": false,
+      "graded": 16,
+      "wp_lost": {
+        "home": 0.0177,
+        "away": 0.0293
+      }
     }
   ]
 }

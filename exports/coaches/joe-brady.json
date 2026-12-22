@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 74,
-    "go": 19,
-    "clear_spots": 24,
-    "clear_go": 15,
-    "agreed": 56,
-    "wins_lost": 0.2287,
-    "wins_lost_kicking": 0.2211
+    "decisions": 79,
+    "go": 20,
+    "clear_spots": 26,
+    "clear_go": 16,
+    "agreed": 59,
+    "wins_lost": 0.2416,
+    "wins_lost_kicking": 0.234
   },
   "out_of_sample": {
-    "decisions": 74,
-    "go": 19,
-    "clear_spots": 24,
-    "clear_go": 15,
-    "agreed": 56,
-    "wins_lost": 0.2287,
-    "wins_lost_kicking": 0.2211
+    "decisions": 79,
+    "go": 20,
+    "clear_spots": 26,
+    "clear_go": 16,
+    "agreed": 59,
+    "wins_lost": 0.2416,
+    "wins_lost_kicking": 0.234
   },
   "seasons": [
     {
@@ -34,13 +34,13 @@
       "teams": [
         "BUF"
       ],
-      "decisions": 74,
-      "go": 19,
-      "clear_spots": 24,
-      "clear_go": 15,
-      "agreed": 56,
-      "wins_lost": 0.2287,
-      "wins_lost_kicking": 0.2211
+      "decisions": 79,
+      "go": 20,
+      "clear_spots": 26,
+      "clear_go": 16,
+      "agreed": 59,
+      "wins_lost": 0.2416,
+      "wins_lost_kicking": 0.234
     }
   ],
   "buckets": [
@@ -49,40 +49,40 @@
       "n": 13,
       "go_rate": 0.9231,
       "model_go_rate": 0.9231,
-      "league_n": 335,
-      "league_go_rate": 0.7463
+      "league_n": 366,
+      "league_go_rate": 0.7404
     },
     {
       "bucket": "2-3",
-      "n": 7,
+      "n": 8,
       "go_rate": null,
       "model_go_rate": null,
-      "league_n": 438,
-      "league_go_rate": 0.3516
+      "league_n": 479,
+      "league_go_rate": 0.3549
     },
     {
       "bucket": "4-6",
-      "n": 16,
-      "go_rate": 0.125,
-      "model_go_rate": 0.5625,
-      "league_n": 647,
-      "league_go_rate": 0.1236
+      "n": 17,
+      "go_rate": 0.1176,
+      "model_go_rate": 0.5882,
+      "league_n": 701,
+      "league_go_rate": 0.1284
     },
     {
       "bucket": "7-10",
-      "n": 17,
-      "go_rate": 0.0588,
-      "model_go_rate": 0.4706,
-      "league_n": 738,
-      "league_go_rate": 0.0718
+      "n": 18,
+      "go_rate": 0.0556,
+      "model_go_rate": 0.5,
+      "league_n": 781,
+      "league_go_rate": 0.073
     },
     {
       "bucket": "11+",
-      "n": 21,
+      "n": 23,
       "go_rate": 0.0,
       "model_go_rate": 0.0,
-      "league_n": 725,
-      "league_go_rate": 0.0621
+      "league_n": 776,
+      "league_go_rate": 0.0593
     }
   ],
   "worst": [
@@ -425,6 +425,54 @@
       }
     },
     {
+      "play_uid": "2026_15_CHI_BUF_2849",
+      "game_id": "2026_15_CHI_BUF",
+      "season": 2026,
+      "week": 15,
+      "posteam": "BUF",
+      "defteam": "CHI",
+      "qtr": 3,
+      "clock": "01:18",
+      "posteam_score": 9,
+      "defteam_score": 14,
+      "ydstogo": 3,
+      "is_goal_to_go": false,
+      "yardline_label": "CHI 4",
+      "decision": "go",
+      "recommendation": "go",
+      "wp_go": 0.393,
+      "wp_punt": 0.2724,
+      "wp_fg": 0.3541,
+      "wp_lost": 0.0,
+      "is_converted": true,
+      "is_fg_made": null,
+      "play_description": "(1:18) 17-J.Allen pass short left to 2-D.Moore for 4 yards, TOUCHDOWN.",
+      "expected_go_rate": 0.4796,
+      "value_vs_typical": 0.0202,
+      "situation": "4th & 3 at CHI 4",
+      "input": {
+        "season": 2026,
+        "qtr": 3,
+        "scoreDiff": -5,
+        "gameSeconds": 978,
+        "halfSeconds": 978,
+        "ydstogo": 3,
+        "yardline100": 4,
+        "goalToGo": false,
+        "posTimeouts": 3,
+        "defTimeouts": 3,
+        "home": 1,
+        "spread": 3.0,
+        "receives2hKickoff": false,
+        "offEpa": 0.07349070589177885,
+        "defEpa": -0.0791594118119736,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2026_08_BAL_BUF_2096",
       "game_id": "2026_08_BAL_BUF",
       "season": 2026,
@@ -518,54 +566,6 @@
         "turf": false,
         "windMph": 8.0,
         "tempF": 59.0
-      }
-    },
-    {
-      "play_uid": "2026_03_LAC_BUF_738",
-      "game_id": "2026_03_LAC_BUF",
-      "season": 2026,
-      "week": 3,
-      "posteam": "BUF",
-      "defteam": "LAC",
-      "qtr": 1,
-      "clock": "04:29",
-      "posteam_score": 0,
-      "defteam_score": 7,
-      "ydstogo": 1,
-      "is_goal_to_go": false,
-      "yardline_label": "BUF 43",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.5605,
-      "wp_punt": 0.517,
-      "wp_fg": 0.4593,
-      "wp_lost": 0.0,
-      "is_converted": true,
-      "is_fg_made": null,
-      "play_description": "(4:29) 17-J.Allen left guard to BUF 44 for 1 yard (3-D.James).",
-      "expected_go_rate": 0.7087,
-      "value_vs_typical": 0.0127,
-      "situation": "4th & 1 at BUF 43",
-      "input": {
-        "season": 2026,
-        "qtr": 1,
-        "scoreDiff": -7,
-        "gameSeconds": 2969,
-        "halfSeconds": 1169,
-        "ydstogo": 1,
-        "yardline100": 57,
-        "goalToGo": false,
-        "posTimeouts": 3,
-        "defTimeouts": 3,
-        "home": 1,
-        "spread": 7.0,
-        "receives2hKickoff": false,
-        "offEpa": 0.20834207236739735,
-        "defEpa": -0.07660034880633651,
-        "indoors": false,
-        "turf": false,
-        "windMph": 12.0,
-        "tempF": 68.0
       }
     }
   ]

@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 221,
-    "go": 58,
-    "clear_spots": 67,
-    "clear_go": 36,
-    "agreed": 149,
-    "wins_lost": 0.8601,
-    "wins_lost_kicking": 0.8319
+    "decisions": 229,
+    "go": 59,
+    "clear_spots": 69,
+    "clear_go": 37,
+    "agreed": 155,
+    "wins_lost": 0.8719,
+    "wins_lost_kicking": 0.8437
   },
   "out_of_sample": {
-    "decisions": 221,
-    "go": 58,
-    "clear_spots": 67,
-    "clear_go": 36,
-    "agreed": 149,
-    "wins_lost": 0.8601,
-    "wins_lost_kicking": 0.8319
+    "decisions": 229,
+    "go": 59,
+    "clear_spots": 69,
+    "clear_go": 37,
+    "agreed": 155,
+    "wins_lost": 0.8719,
+    "wins_lost_kicking": 0.8437
   },
   "seasons": [
     {
@@ -49,13 +49,13 @@
       "teams": [
         "NO"
       ],
-      "decisions": 92,
-      "go": 25,
-      "clear_spots": 31,
-      "clear_go": 18,
-      "agreed": 67,
-      "wins_lost": 0.302,
-      "wins_lost_kicking": 0.2934
+      "decisions": 100,
+      "go": 26,
+      "clear_spots": 33,
+      "clear_go": 19,
+      "agreed": 73,
+      "wins_lost": 0.3137,
+      "wins_lost_kicking": 0.3052
     }
   ],
   "buckets": [
@@ -64,40 +64,40 @@
       "n": 37,
       "go_rate": 0.8378,
       "model_go_rate": 1.0,
-      "league_n": 821,
-      "league_go_rate": 0.7661
+      "league_n": 852,
+      "league_go_rate": 0.7629
     },
     {
       "bucket": "2-3",
-      "n": 28,
-      "go_rate": 0.4643,
-      "model_go_rate": 0.8929,
-      "league_n": 1037,
-      "league_go_rate": 0.3809
+      "n": 30,
+      "go_rate": 0.4667,
+      "model_go_rate": 0.9,
+      "league_n": 1078,
+      "league_go_rate": 0.3813
     },
     {
       "bucket": "4-6",
-      "n": 53,
-      "go_rate": 0.1509,
-      "model_go_rate": 0.5849,
-      "league_n": 1521,
-      "league_go_rate": 0.1644
+      "n": 56,
+      "go_rate": 0.1429,
+      "model_go_rate": 0.5536,
+      "league_n": 1575,
+      "league_go_rate": 0.1651
     },
     {
       "bucket": "7-10",
-      "n": 45,
-      "go_rate": 0.0667,
-      "model_go_rate": 0.4667,
-      "league_n": 1698,
-      "league_go_rate": 0.0783
+      "n": 46,
+      "go_rate": 0.0652,
+      "model_go_rate": 0.4783,
+      "league_n": 1741,
+      "league_go_rate": 0.0787
     },
     {
       "bucket": "11+",
-      "n": 58,
-      "go_rate": 0.0517,
-      "model_go_rate": 0.1379,
-      "league_n": 1682,
-      "league_go_rate": 0.0553
+      "n": 60,
+      "go_rate": 0.05,
+      "model_go_rate": 0.1333,
+      "league_n": 1733,
+      "league_go_rate": 0.0542
     }
   ],
   "worst": [
@@ -344,6 +344,54 @@
   ],
   "best": [
     {
+      "play_uid": "2026_15_NO_TB_1307",
+      "game_id": "2026_15_NO_TB",
+      "season": 2026,
+      "week": 15,
+      "posteam": "NO",
+      "defteam": "TB",
+      "qtr": 2,
+      "clock": "10:12",
+      "posteam_score": 3,
+      "defteam_score": 7,
+      "ydstogo": 2,
+      "is_goal_to_go": false,
+      "yardline_label": "TB 49",
+      "decision": "go",
+      "recommendation": "go",
+      "wp_go": 0.2262,
+      "wp_punt": 0.1856,
+      "wp_fg": 0.1521,
+      "wp_lost": 0.0,
+      "is_converted": true,
+      "is_fg_made": null,
+      "play_description": "(10:12) (Shotgun) 2-S.Rattler pass short left to 0-J.Tyson to TB 46 for 3 yards (22-K.Scott).",
+      "expected_go_rate": 0.5904,
+      "value_vs_typical": 0.0166,
+      "situation": "4th & 2 at TB 49",
+      "input": {
+        "season": 2026,
+        "qtr": 2,
+        "scoreDiff": -4,
+        "gameSeconds": 2412,
+        "halfSeconds": 612,
+        "ydstogo": 2,
+        "yardline100": 49,
+        "goalToGo": false,
+        "posTimeouts": 2,
+        "defTimeouts": 2,
+        "home": -1,
+        "spread": -6.5,
+        "receives2hKickoff": false,
+        "offEpa": -0.03597783565834182,
+        "defEpa": -0.07593658183974393,
+        "indoors": false,
+        "turf": false,
+        "windMph": 8.0,
+        "tempF": 59.0
+      }
+    },
+    {
       "play_uid": "2025_14_NO_TB_2974",
       "game_id": "2025_14_NO_TB",
       "season": 2025,
@@ -533,54 +581,6 @@
         "turf": false,
         "windMph": 15.0,
         "tempF": 73.0
-      }
-    },
-    {
-      "play_uid": "2026_02_NO_BAL_3590",
-      "game_id": "2026_02_NO_BAL",
-      "season": 2026,
-      "week": 2,
-      "posteam": "NO",
-      "defteam": "BAL",
-      "qtr": 4,
-      "clock": "05:41",
-      "posteam_score": 17,
-      "defteam_score": 17,
-      "ydstogo": 1,
-      "is_goal_to_go": false,
-      "yardline_label": "BAL 44",
-      "decision": "go",
-      "recommendation": "go",
-      "wp_go": 0.405,
-      "wp_punt": 0.3202,
-      "wp_fg": 0.2947,
-      "wp_lost": 0.0,
-      "is_converted": true,
-      "is_fg_made": null,
-      "play_description": "(5:41) (No Huddle) 6-T.Shough up the middle to BAL 43 for 1 yard (14-K.Hamilton).",
-      "expected_go_rate": 0.8826,
-      "value_vs_typical": 0.0099,
-      "situation": "4th & 1 at BAL 44",
-      "input": {
-        "season": 2026,
-        "qtr": 4,
-        "scoreDiff": 0,
-        "gameSeconds": 341,
-        "halfSeconds": 341,
-        "ydstogo": 1,
-        "yardline100": 44,
-        "goalToGo": false,
-        "posTimeouts": 3,
-        "defTimeouts": 2,
-        "home": -1,
-        "spread": -8.5,
-        "receives2hKickoff": false,
-        "offEpa": -0.02913663633932079,
-        "defEpa": -0.022527777792920402,
-        "indoors": false,
-        "turf": false,
-        "windMph": 10.0,
-        "tempF": 79.0
       }
     }
   ]

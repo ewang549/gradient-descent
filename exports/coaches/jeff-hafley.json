@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 108,
-    "go": 27,
-    "clear_spots": 22,
-    "clear_go": 9,
-    "agreed": 67,
-    "wins_lost": 0.3204,
-    "wins_lost_kicking": 0.3194
+    "decisions": 115,
+    "go": 30,
+    "clear_spots": 25,
+    "clear_go": 12,
+    "agreed": 72,
+    "wins_lost": 0.3243,
+    "wins_lost_kicking": 0.3233
   },
   "out_of_sample": {
-    "decisions": 108,
-    "go": 27,
-    "clear_spots": 22,
-    "clear_go": 9,
-    "agreed": 67,
-    "wins_lost": 0.3204,
-    "wins_lost_kicking": 0.3194
+    "decisions": 115,
+    "go": 30,
+    "clear_spots": 25,
+    "clear_go": 12,
+    "agreed": 72,
+    "wins_lost": 0.3243,
+    "wins_lost_kicking": 0.3233
   },
   "seasons": [
     {
@@ -34,55 +34,55 @@
       "teams": [
         "MIA"
       ],
-      "decisions": 108,
-      "go": 27,
-      "clear_spots": 22,
-      "clear_go": 9,
-      "agreed": 67,
-      "wins_lost": 0.3204,
-      "wins_lost_kicking": 0.3194
+      "decisions": 115,
+      "go": 30,
+      "clear_spots": 25,
+      "clear_go": 12,
+      "agreed": 72,
+      "wins_lost": 0.3243,
+      "wins_lost_kicking": 0.3233
     }
   ],
   "buckets": [
     {
       "bucket": "1",
-      "n": 9,
-      "go_rate": null,
-      "model_go_rate": null,
-      "league_n": 366,
-      "league_go_rate": 0.7404
+      "n": 11,
+      "go_rate": 0.7273,
+      "model_go_rate": 1.0,
+      "league_n": 401,
+      "league_go_rate": 0.7431
     },
     {
       "bucket": "2-3",
       "n": 19,
       "go_rate": 0.5263,
       "model_go_rate": 0.8947,
-      "league_n": 479,
-      "league_go_rate": 0.3549
+      "league_n": 510,
+      "league_go_rate": 0.351
     },
     {
       "bucket": "4-6",
-      "n": 20,
-      "go_rate": 0.3,
-      "model_go_rate": 0.85,
-      "league_n": 701,
-      "league_go_rate": 0.1284
+      "n": 21,
+      "go_rate": 0.3333,
+      "model_go_rate": 0.8571,
+      "league_n": 761,
+      "league_go_rate": 0.1275
     },
     {
       "bucket": "7-10",
-      "n": 31,
-      "go_rate": 0.0645,
-      "model_go_rate": 0.5806,
-      "league_n": 781,
-      "league_go_rate": 0.073
+      "n": 33,
+      "go_rate": 0.0606,
+      "model_go_rate": 0.6061,
+      "league_n": 840,
+      "league_go_rate": 0.0702
     },
     {
       "bucket": "11+",
-      "n": 29,
-      "go_rate": 0.1034,
-      "model_go_rate": 0.1379,
-      "league_n": 776,
-      "league_go_rate": 0.0593
+      "n": 31,
+      "go_rate": 0.0968,
+      "model_go_rate": 0.129,
+      "league_n": 832,
+      "league_go_rate": 0.0553
     }
   ],
   "worst": [
@@ -521,51 +521,51 @@
       }
     },
     {
-      "play_uid": "2026_03_KC_MIA_3368",
-      "game_id": "2026_03_KC_MIA",
+      "play_uid": "2026_16_LAC_MIA_4131",
+      "game_id": "2026_16_LAC_MIA",
       "season": 2026,
-      "week": 3,
+      "week": 16,
       "posteam": "MIA",
-      "defteam": "KC",
+      "defteam": "LAC",
       "qtr": 4,
-      "clock": "06:00",
-      "posteam_score": 10,
-      "defteam_score": 17,
-      "ydstogo": 5,
+      "clock": "00:44",
+      "posteam_score": 20,
+      "defteam_score": 22,
+      "ydstogo": 4,
       "is_goal_to_go": false,
-      "yardline_label": "MIA 48",
+      "yardline_label": "MIA 35",
       "decision": "go",
       "recommendation": "go",
-      "wp_go": 0.0744,
-      "wp_punt": 0.0485,
-      "wp_fg": 0.0292,
+      "wp_go": 0.1523,
+      "wp_punt": 0.0,
+      "wp_fg": 0.0,
       "wp_lost": 0.0,
-      "is_converted": false,
+      "is_converted": true,
       "is_fg_made": null,
-      "play_description": "(6:00) (Shotgun) 2-M.Willis pass incomplete short right to 21-K.Coleman (20-N.Williams).",
-      "expected_go_rate": 0.565,
-      "value_vs_typical": 0.0113,
-      "situation": "4th & 5 at MIA 48",
+      "play_description": "(:44) (No Huddle, Shotgun) 2-M.Willis pass incomplete short left to 18-C.Bell (20-C.Hart). PENALTY on LAC-20-C.Hart, Defensive Pass Interference, 5 yards, enforced at MIA 35 - No Play.",
+      "expected_go_rate": 0.917,
+      "value_vs_typical": 0.0126,
+      "situation": "4th & 4 at MIA 35",
       "input": {
         "season": 2026,
         "qtr": 4,
-        "scoreDiff": -7,
-        "gameSeconds": 360,
-        "halfSeconds": 360,
-        "ydstogo": 5,
-        "yardline100": 52,
+        "scoreDiff": -2,
+        "gameSeconds": 44,
+        "halfSeconds": 44,
+        "ydstogo": 4,
+        "yardline100": 65,
         "goalToGo": false,
-        "posTimeouts": 2,
-        "defTimeouts": 3,
+        "posTimeouts": 0,
+        "defTimeouts": 0,
         "home": 1,
-        "spread": -10.0,
+        "spread": -4.5,
         "receives2hKickoff": false,
-        "offEpa": -0.06107142817456829,
-        "defEpa": -0.026370457671034665,
+        "offEpa": -0.11687525844612294,
+        "defEpa": 0.0846365254628333,
         "indoors": false,
         "turf": false,
-        "windMph": 5.0,
-        "tempF": 86.0
+        "windMph": 8.0,
+        "tempF": 59.0
       }
     }
   ]

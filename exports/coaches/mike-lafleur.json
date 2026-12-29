@@ -9,22 +9,22 @@
     }
   ],
   "career": {
-    "decisions": 104,
-    "go": 23,
-    "clear_spots": 27,
+    "decisions": 111,
+    "go": 25,
+    "clear_spots": 28,
     "clear_go": 9,
-    "agreed": 59,
-    "wins_lost": 0.4441,
-    "wins_lost_kicking": 0.4308
+    "agreed": 62,
+    "wins_lost": 0.4742,
+    "wins_lost_kicking": 0.4609
   },
   "out_of_sample": {
-    "decisions": 104,
-    "go": 23,
-    "clear_spots": 27,
+    "decisions": 111,
+    "go": 25,
+    "clear_spots": 28,
     "clear_go": 9,
-    "agreed": 59,
-    "wins_lost": 0.4441,
-    "wins_lost_kicking": 0.4308
+    "agreed": 62,
+    "wins_lost": 0.4742,
+    "wins_lost_kicking": 0.4609
   },
   "seasons": [
     {
@@ -34,13 +34,13 @@
       "teams": [
         "ARI"
       ],
-      "decisions": 104,
-      "go": 23,
-      "clear_spots": 27,
+      "decisions": 111,
+      "go": 25,
+      "clear_spots": 28,
       "clear_go": 9,
-      "agreed": 59,
-      "wins_lost": 0.4441,
-      "wins_lost_kicking": 0.4308
+      "agreed": 62,
+      "wins_lost": 0.4742,
+      "wins_lost_kicking": 0.4609
     }
   ],
   "buckets": [
@@ -49,40 +49,40 @@
       "n": 14,
       "go_rate": 0.8571,
       "model_go_rate": 1.0,
-      "league_n": 366,
-      "league_go_rate": 0.7404
+      "league_n": 401,
+      "league_go_rate": 0.7431
     },
     {
       "bucket": "2-3",
       "n": 17,
       "go_rate": 0.2941,
       "model_go_rate": 0.7059,
-      "league_n": 479,
-      "league_go_rate": 0.3549
+      "league_n": 510,
+      "league_go_rate": 0.351
     },
     {
       "bucket": "4-6",
-      "n": 18,
-      "go_rate": 0.1667,
-      "model_go_rate": 0.7778,
-      "league_n": 701,
-      "league_go_rate": 0.1284
+      "n": 21,
+      "go_rate": 0.1905,
+      "model_go_rate": 0.8095,
+      "league_n": 761,
+      "league_go_rate": 0.1275
     },
     {
       "bucket": "7-10",
-      "n": 33,
-      "go_rate": 0.0303,
-      "model_go_rate": 0.5455,
-      "league_n": 781,
-      "league_go_rate": 0.073
+      "n": 36,
+      "go_rate": 0.0556,
+      "model_go_rate": 0.5833,
+      "league_n": 840,
+      "league_go_rate": 0.0702
     },
     {
       "bucket": "11+",
-      "n": 22,
-      "go_rate": 0.0909,
+      "n": 23,
+      "go_rate": 0.087,
       "model_go_rate": 0.0,
-      "league_n": 776,
-      "league_go_rate": 0.0593
+      "league_n": 832,
+      "league_go_rate": 0.0553
     }
   ],
   "worst": [
@@ -279,47 +279,47 @@
       }
     },
     {
-      "play_uid": "2026_02_SEA_ARI_132",
-      "game_id": "2026_02_SEA_ARI",
+      "play_uid": "2026_16_ARI_NO_416",
+      "game_id": "2026_16_ARI_NO",
       "season": 2026,
-      "week": 2,
+      "week": 16,
       "posteam": "ARI",
-      "defteam": "SEA",
+      "defteam": "NO",
       "qtr": 1,
-      "clock": "13:30",
+      "clock": "09:33",
       "posteam_score": 0,
       "defteam_score": 0,
-      "ydstogo": 2,
+      "ydstogo": 6,
       "is_goal_to_go": false,
-      "yardline_label": "SEA 49",
-      "decision": "punt",
+      "yardline_label": "NO 11",
+      "decision": "field_goal",
       "recommendation": "go",
-      "wp_go": 0.3785,
-      "wp_punt": 0.3576,
-      "wp_fg": 0.3069,
-      "wp_lost": 0.021,
+      "wp_go": 0.3187,
+      "wp_punt": 0.2616,
+      "wp_fg": 0.2962,
+      "wp_lost": 0.0224,
       "is_converted": null,
-      "is_fg_made": null,
-      "play_description": "(13:30) 12-B.Gillikin punts 35 yards to SEA 14, Center-59-C.Kreiter, downed by ARI-84-E.Higgins.",
-      "expected_go_rate": 0.3088,
-      "value_vs_typical": -0.0065,
-      "situation": "4th & 2 at SEA 49",
+      "is_fg_made": true,
+      "play_description": "(9:33) 38-C.Ryland 29 yard field goal is GOOD, Center-59-C.Kreiter, Holder-12-B.Gillikin.",
+      "expected_go_rate": 0.0092,
+      "value_vs_typical": -0.0002,
+      "situation": "4th & 6 at NO 11",
       "input": {
         "season": 2026,
         "qtr": 1,
         "scoreDiff": 0,
-        "gameSeconds": 3510,
-        "halfSeconds": 1710,
-        "ydstogo": 2,
-        "yardline100": 49,
+        "gameSeconds": 3273,
+        "halfSeconds": 1473,
+        "ydstogo": 6,
+        "yardline100": 11,
         "goalToGo": false,
         "posTimeouts": 3,
-        "defTimeouts": 3,
-        "home": 1,
-        "spread": -3.5,
-        "receives2hKickoff": false,
-        "offEpa": -0.010827817144051939,
-        "defEpa": -0.11848548923308057,
+        "defTimeouts": 2,
+        "home": -1,
+        "spread": -7.5,
+        "receives2hKickoff": true,
+        "offEpa": -0.09813913738568861,
+        "defEpa": 0.037592116199470164,
         "indoors": true,
         "turf": false,
         "windMph": 0.0,

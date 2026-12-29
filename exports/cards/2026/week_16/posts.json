@@ -1,0 +1,14 @@
+{
+  "season": 2026,
+  "week": 16,
+  "posts": [
+    {
+      "card": "worst-call.png",
+      "text": "The costliest 4th-down call of Week 16: Dan Quinn punted on 4th & 1 at WAS 24, up 7 on MIN with 3:42 left.\n\nGoing for it: 84.3% win probability. What WAS did: 75.6%. That's 8.7 points given away."
+    },
+    {
+      "card": "leaderboard.png",
+      "text": "Wins given away on 4th down through Week 16: win probability lost vs the model's best call, summed over every graded call (1.00 = one win).\n\nFewest: Brady (BUF) 0.24, Bowles (TB) 0.25\nMost: Payton (DEN) 0.82, Quinn (WAS) 0.71\n\nMin 30 calls."
+    }
+  ]
+}
